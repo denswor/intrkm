@@ -1,0 +1,8 @@
+<?php
+
+$MESS['LM_AUTO_BRANCHES_CURRENT_BRANCH'] = 'Ваш филиал';
+$MESS['LM_AUTO_BRANCHES_ADDRESS'] = 'Адрес';
+$MESS['LM_AUTO_BRANCHES_PHONES'] = 'Телефон';
+$MESS['LM_AUTO_BRANCHES_EMAIL'] = 'E-mail';
+$MESS['LM_AUTO_BRANCHES_DESCRIPTION'] = 'Описание';
+$MESS['LM_AUTO_BRANCHES_NAME'] = 'Название филиала';

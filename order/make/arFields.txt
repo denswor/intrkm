@@ -1,0 +1,22 @@
+Array
+(
+    [ORDER_ID] => 105672
+    [ORDER_REAL_ID] => 105672
+    [ORDER_ACCOUNT_NUMBER_ENCODE] => 105672
+    [ORDER_DATE] => 07.09.2026 15:54:31
+    [ORDER_USER] => Дмитрий
+    [PRICE] => 518 руб
+    [BCC] => info@interkom-l.ru
+    [EMAIL] => suworow.dmitr@yandex.ru
+    [ORDER_LIST] => [ш6729] Фильтр воздушный HYUNDAI TUCSON 04-, KIA SPORTAGE 04- MASUMA - 1.00 шт x 518 руб<br/>
+
+    [SALE_EMAIL] => info@interkom-l.ru
+    [DELIVERY_PRICE] => 0
+    [ORDER_PUBLIC_URL] => 
+    [COMMENT_NOTE] => 
+    [FIO] => Дмитрий
+    [PHONE] => +7 (951) 440-94-94
+    [DELIVERY_TYPE] => Самовывоз
+    [DELIVERY_ADDRESS] => Челябинск, ТРК Викинг, пр. Победы, 390а
+    [PAYMENT] => Оплата при получении товара наличными или пластиковой картой через терминал в магазине
+)

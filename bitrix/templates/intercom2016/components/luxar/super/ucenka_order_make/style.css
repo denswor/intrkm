@@ -1,0 +1,15 @@
+@media print {
+    .fast_order_fixed_container,
+    #sidebar,
+    #header,
+    .footer_map,
+    #footer-container,
+    .bx-breadcrumb,
+    .cart_steps_container,
+    .bx_ordercart_order_pay_center,
+    h1.block_title,
+    jdiv,
+    #panel {
+        display: none;
+    }
+}

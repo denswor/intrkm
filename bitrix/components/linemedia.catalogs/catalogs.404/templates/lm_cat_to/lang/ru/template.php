@@ -1,0 +1,1 @@
+<?php$MESS['LM_CATALOGS_MODULE_AUTO_NOT_INSTALL'] = 'Модуль системы Linemedia Автоэксперт не установлен';

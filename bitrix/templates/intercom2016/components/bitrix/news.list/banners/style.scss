@@ -1,0 +1,38 @@
+@import "../../../../scss/variables";
+
+.banners {
+  padding: 20px 0;
+
+  &__item {
+    margin-bottom: 10px;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    &.with_mobile {
+      .banners {
+
+        &__desktop {
+          display: block;
+          
+          @media #{$phone} {
+            display: none;
+          }
+        }
+
+        &__mobile {
+          display: none;
+
+          @media #{$phone} {
+            display: block;
+          }
+        }
+      }
+    }
+
+    img {
+      width: 100%;
+    }
+  }
+}

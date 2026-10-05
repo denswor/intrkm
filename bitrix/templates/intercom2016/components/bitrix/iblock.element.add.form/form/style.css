@@ -1,0 +1,35 @@
+.vacancy-form-container .vacancy-form-line {
+	margin-bottom:10px;
+}
+.vacancy-form-container .vacancy-form-line .vacancy-form-name {
+	font-weight:bold;
+	margin-bottom:3px;
+}
+.vacancy-form-container .vacancy-form-line .vacancy-form-name .requred {
+	color:#f00;
+}
+.vacancy-form-container .vacancy-form-line input[type="text"],
+.vacancy-form-container .vacancy-form-line textarea,
+.vacancy-form-container .vacancy-form-line select {
+	background: #fff;
+	border: 1px solid #c1c5c8;
+	border-radius: 2px;
+	color: #000;
+	box-shadow: inset 2px 2px 2px -1px rgba(180,188,191,0.5);
+	display: inline-block;
+	outline: none;
+	vertical-align: middle;
+	font-size: 14px;
+	padding: 6px 8px;
+	margin-bottom: 3px;
+}
+.vacancy-form-container .vacancy-form-line textarea {
+	width:700px;
+	height:100px;
+}
+.vacancy-form-container .vacancy-form-line.error input[type="text"],
+.vacancy-form-container .vacancy-form-line.error textarea,
+.vacancy-form-container .vacancy-form-line.error select  {
+	border-color:#f00;
+	background:rgba(255,0,0,.1);
+}

@@ -1,0 +1,46 @@
+<?
+$aMenuLinks = Array(
+	Array(
+		"Магазины", 
+		"shops/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Доставка и оплата", 
+		"https://interkom-l.ru/info/usloviya-dostavki.php", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Новости", 
+		"/info/news/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"ishop@interkom-l.com", 
+		"mailto:ishop@interkom-l.com", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"<a href=\"https://vk.com/interkom_l\" target=\"_blank\" ><img width=\"20\" margin-top=\"-3px\" alt=\"vk_logo_icon_186897.png\" src=\"/upload/medialibrary/36a/90gv9gnmfeo3xenf59i1a2sfc5tghqyk/vk_logo_icon_186897.png\" height=\"20\" title=\"vk_logo_icon_186897.png\" align=\"top\"></a>", 
+		"", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"", 
+		"", 
+		Array(), 
+		Array(), 
+		"" 
+	)
+);
+?>

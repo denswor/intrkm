@@ -1,0 +1,41 @@
+.store_amount {
+  background: #fff;
+  padding: 20px;
+  box-sizing: border-box;
+}
+.store_amount table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.store_amount table td, .store_amount table th {
+  padding: 5px;
+  border: 1px solid #cbcbcb;
+}
+.store_amount table th {
+  text-align: center;
+  font-weight: bold;
+}
+.store_amount table td.count {
+  text-align: center;
+}
+.store_amount .basket_container {
+  background: #fff;
+  overflow: auto;
+}
+.store_amount .store_cities {
+  margin-bottom: 20px;
+}
+.store_amount .store_cities select {
+  display: inline-block;
+  vertical-align: middle;
+  background: #fff;
+  border: 1px solid #cbcbcb;
+  padding: 0 10px;
+  line-height: 30px;
+  height: 30px;
+  -webkit-border-radius: 15px;
+  -moz-border-radius: 15px;
+  border-radius: 15px;
+}
+
+/*# sourceMappingURL=style.css.map */

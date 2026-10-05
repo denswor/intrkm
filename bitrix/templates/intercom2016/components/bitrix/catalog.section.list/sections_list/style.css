@@ -1,0 +1,80 @@
+ul.section-list-index-container {
+	margin:0;
+	padding:0;
+}
+	ul.section-list-index-container li {
+		margin:0 15px 35px 0;
+		padding:0;
+		float:left;
+		list-style-type:none;
+		position:relative;
+	}
+		ul.section-list-index-container li:after {
+			content:'';
+			display:block;
+			width:100%;
+			height:20px;
+			background:url(images/shadow.png) no-repeat center top;
+			position:absolute;
+			bottom:-20px;
+			left:0;
+		}
+		ul.section-list-index-container li a:link,
+		ul.section-list-index-container li a:visited {
+			text-decoration:none;
+			display:block;
+			width:205px;
+			height:243px;
+			background:#fff;
+			border:1px solid #e6e6e6;
+			border-top:0;
+			border-bottom:0;
+			border-radius:20px;
+			transition:all .3s linear;
+		}
+		ul.section-list-index-container li a:hover {
+			transform:translate(0,-10px);
+		}
+			ul.section-list-index-container li a .title_container {
+				height:26px;
+				display:block;
+				overflow:hidden;
+				padding:5px;
+			}
+			ul.section-list-index-container li a .title {
+				line-height:1.2em;
+				text-align:center;
+				color:#000;
+				text-transform:uppercase;
+				display:table-cell;
+				transition:all .3s linear;
+				padding:0 10px;
+				height:32px;
+				vertical-align:middle;
+				width:223px;
+				overflow:hidden;
+			}
+				ul.section-list-index-container li a:hover .title { color:#ff0f09; }
+			ul.section-list-index-container li a .image {
+				display:block;
+				height:161px;
+				background-repeat:no-repeat;
+				background-position: center center;
+				background-size:contain;
+				background-origin:content-box;
+				padding:10px;
+			}
+			ul.section-list-index-container li a .counts {
+				line-height:27px;
+				text-align:left;
+				font-size:12px;
+				border-bottom-left-radius:20px;
+				border-bottom-right-radius:20px;
+				background:url(../../../../images/top_menu_container_bcg.png);
+				color:#a7a7a7;
+				display:block;
+				padding:0 16px;
+			}
+				ul.section-list-index-container li a .counts span {
+					color:#fff;
+				}

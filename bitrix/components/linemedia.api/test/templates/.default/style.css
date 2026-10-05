@@ -1,0 +1,53 @@
+div.api-test-function-args { 
+    display:none;
+}
+
+div.api-test-response {
+    padding: 5px;
+    margin: 15px 5px 5px 5px; 
+    border: 1px solid #999999;
+}
+
+#api-test-additional-args {
+    padding: 5px;
+    margin: 5px;
+    border: 1px dotted #333333;
+}
+
+div.arg-array {
+    padding: 10px 5px 0px 5px;
+    margin:8px 5px 5px 40px;
+    border: 1px dotted #cccccc;
+    border-radius: 15px 0 0 0;
+}
+
+.test-api-wrapper .api-test-response pre {
+    border-radius 5px;
+    background-color: #fffff6;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.test-api-wrapper .test-api-table {
+    width: 600px;
+}
+
+.test-api-wrapper  .test-api-table td input, .test-api-table td select {
+    width: 300px;
+}
+
+.test-api-wrapper .submit input {
+    padding: 5px;
+    margin: 5px 0 0 0;
+}
+
+.test-api-wrapper .arg-title {
+    display: inline-block;
+    font-size: 16px;
+    font-family: Courier, Helvetica, Arial !important;
+    margin: 0 10px 0 5px;
+    width: 320px;
+}
+
+
+

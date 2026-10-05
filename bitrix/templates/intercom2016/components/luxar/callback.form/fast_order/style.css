@@ -1,0 +1,67 @@
+.fast-order {
+	width:208px;
+	border:1px solid #e6e6e6;
+	border-top:none;
+	border-bottom:none;
+	border-radius:21px;
+	background:#fff;
+}
+	.fast-order .title {
+		line-height:41px;
+		height:41px;
+		border-radius:21px;
+		font-size:18px;
+		font-weight:300;
+		color:#b5b5b5;
+		background:url(/bitrix/templates/intercom2016/images/top_menu_container_bcg.png);
+		text-align:left;
+		position:relative;
+		text-transform:uppercase;
+		padding-left:39px;
+		margin-bottom:4px;
+	}
+	.fast-order .title::before {
+		content:'';
+		display:block;
+		width:40px;
+		height:40px;
+		position:absolute;
+		top:1px;
+		left:1px;
+		background:url(images/title.png) no-repeat 0 0;
+	}
+	.fast-order .form-text {
+		
+	}
+	.fast-order .form-line {
+		margin-bottom:4px;
+		text-align:center;
+		padding:0 4px;
+	}
+		.fast-order .form-line input[type="text"], 
+		.fast-order .form-line input[type="date"], 
+		.fast-order .form-line textarea, 
+		.fast-order .form-line select {
+			background:#f4f4f4;
+			height:auto;
+			line-height:31px;
+			font-size:14px;
+			text-transform:uppercase;
+			padding:0 6px;
+			border:none;
+			box-shadow:0 1px 3px rgba(0,0,0,.35) inset;
+			width:94%;
+		}
+		.fast-order .form-line textarea {
+			line-height:1.2em;
+			text-transform:none;
+			height:60px;
+			padding:6px;
+		}
+	.fast-order .btn {
+		width:100%;
+	}
+	.fast-order .form-result {
+		text-align:center;
+		padding:10px;
+	}

@@ -1,0 +1,50 @@
+$laptop: 'screen and (max-width: 1440px)';
+$desktop: 'screen and (max-width: 1279px)';
+$tablet: 'screen and (max-width: 999px)';
+$phone: 'screen and (max-width: 749px)';
+
+$onlyWideDesktop: 'screen and (min-width: 1280px)';
+$onlyDesktop: 'screen and (min-width: 1000px) and (max-width: 1279px)';
+$onlyTablet: 'screen and (min-width: 750px) and (max-width: 999px)';
+$onlyPhone: 'screen and (max-width: 749px)';
+$onlySmallPhone:'screen and (max-width: 414px)';
+$onlyTablet_and_Desktop:'screen and (min-width: 750px) and (max-width: 1279px)';
+
+.registratsiya {
+  margin-bottom: 20px;
+
+  &__types {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+
+    @media #{$phone} {
+      flex-wrap: wrap;
+    }
+
+    &_item {
+      width: calc(50% - 10px);
+      background: rgba(0,0,0,.1);
+      padding: 20px;
+      box-sizing: border-box;
+
+      @media #{$phone} {
+        width: 100%;
+      }
+
+      span {
+        display: block;
+      }
+
+      &_title {
+        font-weight: bold;
+        font-size: 1.2em;
+        margin-bottom: 10px;
+      }
+
+      &_description {
+
+      }
+    }
+  }
+}

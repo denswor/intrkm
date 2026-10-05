@@ -1,0 +1,11 @@
+html {
+	background:#fff;
+}
+.page_container {
+	width:1024px;
+	position:relative;
+	margin:0 auto;
+}
+body {
+	padding:15px;
+}

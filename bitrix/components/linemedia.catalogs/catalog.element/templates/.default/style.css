@@ -1,0 +1,89 @@
+.lm-catalogs-element-wrapper .body {
+    margin: 20px 0 0 0;
+}
+
+.lm-catalogs-element-wrapper .image {
+    float: left;
+	width:300px;
+	min-height:150px;
+}
+.lm-catalogs-element-wrapper .nav-tabs li {
+    list-style: none;
+}
+.lm-catalogs-element-wrapper .nav-tabs{
+	margin-bottom:0px;
+}
+.lm-catalogs-element-wrapper .tab-content{
+	padding:20px; background:#fff; border:1px solid #DDDDDD; border-top-color:#fff;
+}
+.lm-catalogs-element-wrapper .img {
+	-webkit-box-sizing:border-box;
+	-moz-box-sizing:border-box;
+	box-sizing:border-box;
+    float: left;
+	width:140px;
+	height:140px;
+	text-align:center;
+	vertical-align:middle;
+	display:table-cell;
+	border:1px solid #D0D0D0;
+	background:#FFF;
+	border-radius:5px;
+	-moz-border-radius:5px;
+	-webkit-border-radius:5px;
+	position:relative;
+	margin-bottom:10px;
+	margin-right:10px;
+	
+}
+.lm-catalogs-element-wrapper .img:hover {
+	border-color: #0088cc;
+	-webkit-box-shadow: 0 1px 4px rgba(0, 105, 214, 0.25);
+	-moz-box-shadow: 0 1px 4px rgba(0, 105, 214, 0.25);
+	box-shadow: 0 1px 4px rgba(0, 105, 214, 0.25);
+}
+.lm-catalogs-element-wrapper .img a img{
+	position:absolute;
+	margin:auto;
+	top:0;
+	bottom:0;
+	left:0;
+	right:0;
+}
+.lm-catalogs-element-wrapper .image{margin-bottom:20px;}
+.lm-catalogs-element-wrapper .image + .lm-catalogs-element-wrapper .properties{
+	float: left;
+    margin: 0 20px 0 20px;
+    max-width: 350px;
+}
+.lm-catalogs-element-wrapper .properties {
+    float: left;
+    margin: 0 0 0 20px;
+    max-width: 350px;
+}
+.lm-catalogs-element-wrapper .properties .props {
+    list-style-type: none;
+}
+.lm-catalogs-element-wrapper .properties .props > li{
+	list-style:none;
+}
+.lm-catalogs-element-wrapper .lm-catalogs-use-module-linemedia-auto {
+    clear: both;
+    margin: 20px 0 0 0;
+}
+.lm-catalogs-element-wrapper .catalog-detail-images.mini-icons{
+	margin:10px 10px 0 0;
+	display:inline-block;
+}
+.lm-catalogs-element-wrapper .catalog-detail-images > img{
+	border:1px solid #DDDDDD;
+}
+
+.lm-catalogs-element-wrapper #appliance-toggle, .lm-catalogs-element-wrapper #appliance-toggle:hover {
+    border-bottom: 1px dashed;
+    text-decoration: none;
+}
+
+.lm-catalogs-element-wrapper #appliance-toggle span {
+    font-size: 10px;
+}

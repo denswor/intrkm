@@ -1,0 +1,1 @@
+<?php$MESS['LM_CATALOGS_CURRENCY'] = 'руб.';

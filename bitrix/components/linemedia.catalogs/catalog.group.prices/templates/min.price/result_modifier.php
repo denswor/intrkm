@@ -1,0 +1,1 @@
+<?php$arParams['TEXT'] = ($arParams['TEXT']) ? ((string) $arParams['TEXT']) : (GetMessage('LM_CATALOGS_MIN_PRICE_FROM').' #PRICE# #CURRENCY#');if ($arParams['ROUND'] == 'Y') {	$arResult['PRICE_MIN'] = (int) $arResult['PRICE_MIN'];}$arResult['TEXT'] = str_replace(	array('#PRICE#', '#CURRENCY#'),	array($arResult['PRICE_MIN'], $arResult['CURRENCY']),	$arParams['TEXT']);

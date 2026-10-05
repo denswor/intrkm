@@ -1,0 +1,64 @@
+ul.footer-menu
+{
+	list-style:none;
+	margin:0;
+	padding:0;
+	height:36px;
+	line-height:36px;
+	background:rgba(131,131,131,.32);
+	position:relative;
+}
+ul.footer-menu::before,
+ul.footer-menu::after {
+	content:'';
+	position:absolute;
+	top:0;
+	display:block;
+	height:36px;
+	background:url(images/bcg.png) no-repeat 0 0;
+}
+ul.footer-menu::before {
+	width:29px;
+	left:-29px;
+	background-position:0 0;
+}
+ul.footer-menu::after {
+	width:31px;
+	right:-31px;
+	background-position:-29px 0;
+}
+ul.footer-menu li
+{
+	padding:0;
+	margin: 0 25px 0 0;
+	float:left;
+}
+ul.footer-menu li:last-child {
+	margin-right:0;
+}
+ul.footer-menu li a
+{
+	color:#fff;
+	text-decoration:none;
+	font-size:13px;
+}
+ul.footer-menu li a:visited
+{
+	color:#fff;
+}
+
+ul.footer-menu li a:hover,
+ul.footer-menu li a.selected:link, 
+ul.footer-menu li a.selected:visited, 
+ul.footer-menu li a.selected:active, 
+ul.footer-menu li a.selected:hover
+{
+	color:#de322e;
+}
+ul.footer-menu li a.selected:link, 
+ul.footer-menu li a.selected:visited, 
+ul.footer-menu li a.selected:active, 
+ul.footer-menu li a.selected:hover
+{
+	font-weight:600;
+}

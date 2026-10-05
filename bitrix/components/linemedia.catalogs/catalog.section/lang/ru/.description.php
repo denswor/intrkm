@@ -1,0 +1,4 @@
+<?php
+
+$MESS['LM_CATALOGS_CATALOG_SECTION_TITLE'] = 'Разделы каталога';
+$MESS['LM_CATALOGS_CATALOG_SECTION_DESCRIPTION'] = 'Разделы каталога';

@@ -1,0 +1,1 @@
+<?$arParams['SELECTOR']  = (string) (($arParams['SELECTOR']) ? ($arParams['SELECTOR']) : ('.lm-catalogs-appliance'));$arParams['ATTRIBUTE'] = (string) (($arParams['ATTRIBUTE']) ? ($arParams['ATTRIBUTE']) : ('href'));$arParams['REDIRECT']  = ($arParams['REDIRECT'] == 'Y');

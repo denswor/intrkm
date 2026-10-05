@@ -1,0 +1,79 @@
+.managers_opt_block {
+	
+}
+	.managers_opt_block h2 {
+		margin-top:0;
+		padding-top:0;
+	}
+	.managers_opt_block .manager_list {
+		margin:0;
+		padding:0;
+	}
+		.managers_opt_block .manager_list li.item {
+			margin:0 2% 2% 0;
+			padding:0;
+			list-style-type:none;
+			width:31%;
+			float:left;
+			min-height:243px;
+		}			
+		.managers_opt_block .manager_list li.item h3 {
+			color:#de322e;
+			font-size:16px;
+			margin:0;
+			padding:0;
+		}
+		.managers_opt_block .manager_list li.item .image {
+			width:164px;
+			float:left;
+			margin:0 10px 0 0;
+			text-align:center;
+			
+		}
+			.managers_opt_block .manager_list li.item .image span {
+				width:164px;
+				height:155px;
+				display:block;
+				margin-bottom:10px;
+				background-repeat:no-repeat;
+				background-position:center center;
+			}
+			.managers_opt_block .manager_list li.item .image .btn {
+				font-size:14px;
+				line-height:34px;
+				padding:0 20px;
+			}
+		.managers_opt_block .manager_list li.item .manager_contacts {
+			margin:0;
+			padding:0;
+			overflow:hidden;
+		}
+			.managers_opt_block .manager_list li.item .manager_contacts {
+				margin:0;
+				padding:0;
+				list-style-type:none;
+				color:#929292;
+				font-size:12px;
+			}
+				.managers_opt_block .manager_list li.item .manager_contacts li {
+					margin-bottom:3px;
+				}
+				.managers_opt_block .manager_list li.item .manager_contacts span {
+					font-size:13px;
+					color:#2f506e;
+				}
+				.managers_opt_block .manager_list li.item .manager_contacts img {
+					vertical-align:middle;
+				}
+@media screen and (max-width:768px) {
+	.managers_opt_block .manager_list li.item {
+		float:none;
+		margin:0 0 20px 0;
+		width:100%;
+	}
+}
+@media screen and (max-width:500px) {
+}
+@media screen and (min-width:500px) and (max-width:768px) {
+	
+}

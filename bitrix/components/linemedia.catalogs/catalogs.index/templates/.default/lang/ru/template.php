@@ -1,0 +1,1 @@
+<?php$MESS['LM_CATALOG_ELEMENTS'] = 'Элементов';

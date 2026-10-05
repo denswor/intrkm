@@ -1,0 +1,110 @@
+.index-sections {
+
+}
+.index-sections ul {
+	margin:0;
+	padding:20px;
+}
+.index-sections ul li {
+	margin:0;
+	padding:0 10px;
+	list-style-type:none;
+	line-height:1.2em;
+	font-size:12px;
+}
+.index-sections ul li a:link,
+.index-sections ul li a:visited {
+	color:#7f7f7f;
+	text-decoration:none;
+}
+.index-sections ul li a:hover {
+	text-decoration:none;
+	color:#de322e;
+}
+.index-sections ul li.DEPTH_LEVEL_1 {
+	float:left;
+	width:17%;
+	margin-right:10px;
+	margin-bottom:20px;
+	border-right:1px solid #eaeaea;
+}
+.index-sections ul li.DEPTH_LEVEL_1:nth-child(5n) {
+	margin-right:0;
+	border-right:none;
+}
+.index-sections ul li.DEPTH_LEVEL_1:nth-child(6n) {
+}
+.index-sections ul li.DEPTH_LEVEL_1 a.title:link,
+.index-sections ul li.DEPTH_LEVEL_1 a.title:visited {
+	font-weight:bold;
+	display:block;
+	height:111px;
+	color:#181818;
+	margin-bottom:10px;
+}
+.index-sections ul li.DEPTH_LEVEL_1 a.title:hover {
+	color:#de322e;
+}
+.index-sections ul li.DEPTH_LEVEL_1 a.title span {
+	display:block;
+	margin:0 auto;
+	width:100px;
+	height:80px;
+	background-repeat:no-repeat;
+	background-position:center center;
+	background-size:contain;
+}
+.index-sections ul li ul {
+	padding:0;
+	height:120px;
+}
+.index-sections ul li ul li {
+	margin-bottom:5px;
+	white-space:nowrap;
+	text-overflow:ellipsis;
+	overflow:hidden;
+	padding:0;
+}
+.index-sections ul li ul li.readmore a {
+	color:#de322e;
+}
+
+@media screen and (max-width:768px) {
+	.index-sections ul li.DEPTH_LEVEL_1 {
+		margin-right:1%;
+		margin-left:1%;
+		width:44%;
+		font-size:14px;
+	}
+	.index-sections ul li.DEPTH_LEVEL_1:nth-child(2n) {
+		border-right:0;
+	}
+	.index-sections ul li.DEPTH_LEVEL_1 a.title:link,
+	.index-sections ul li.DEPTH_LEVEL_1 a.title:visited {
+		margin-bottom:0;
+	}
+	.index-sections ul li {
+		line-height:1.5em;
+		font-size:14px;
+	}
+	.index-sections ul li ul {
+		height:143px;
+	}
+}
+@media screen and (max-width:500px) {
+	.index-sections ul li.DEPTH_LEVEL_1 {
+		margin-right:1%;
+		margin-left:1%;
+		float:none;
+		width:98%;
+		font-size:14px;
+		border-right:0;
+		text-align:center;
+	}
+	.index-sections ul li ul {
+		height:auto;
+	}
+}
+@media screen and (min-width:500px) and (max-width:768px) {
+	
+}

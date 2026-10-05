@@ -1,0 +1,1 @@
+<?php$MESS['LM_CATALOGS_APPLIANCE_SELECTOR']  = "Селектор для вызова popup'a  формате jQuery";$MESS['LM_CATALOGS_APPLIANCE_ATTRIBUTE'] = "Атрибут ссылки для перехода";$MESS['LM_CATALOGS_APPLIANCE_REDIRECT']  = "Переходить сразу, если выбрана применимость";

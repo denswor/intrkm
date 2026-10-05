@@ -1,0 +1,268 @@
+.grid{}
+.grid .bx_content_section{
+	margin-bottom: 15px;
+}
+.grid .bx_sidebar{
+	margin-bottom: 15px;
+}
+
+/* grid2x1 */
+.grid2x1{}
+.grid2x1 .bx_content_section{
+	float: left;
+	width: 66%;
+	margin-bottom: 15px;
+}
+.grid2x1 .bx_sidebar{
+	float: right;
+	width: 33%;
+	margin-bottom: 15px;
+	padding-left: 5%;
+	-webkit-box-sizing:border-box;
+	-moz-box-sizing:border-box;
+	box-sizing:border-box;
+}
+@media (max-width:960px){
+	.grid2x1 .bx_sidebar{
+		padding-left: 4%;
+	}
+}
+@media (max-width:640px) {
+	.grid2x1 .bx_content_section,
+	.grid2x1 .bx_sidebar{
+		width: 100%;
+		float: none;
+	}
+	.grid2x1 .bx_sidebar{
+		padding-left: 3%;
+	}
+}
+@media (max-width:479px){
+	.grid2x1 .bx_sidebar{
+		padding-left: 1%;
+	}
+
+}
+
+
+.catalog_tab_container {
+	padding:20px 0;
+}
+
+.catalog-tab-list ul.tabs {
+	margin:-5px 0 0 0;
+	padding:0;
+}
+	.catalog-tab-list ul.tabs li {
+		position:relative;
+		margin:0 5px 0 0;
+		padding:0;
+		float:left;
+		list-style-type:none;
+	}
+		.catalog-tab-list ul.tabs li a:link,
+		.catalog-tab-list ul.tabs li a:visited {
+			display:block;
+			color:#3d3d3d;
+			font-size:18px;
+			line-height:41px;
+			width:202px;			
+			text-decoration:none;
+			border-bottom:0;
+			background:url(images/normal_shadow.png) no-repeat right bottom #dedede;
+			border-top-left-radius:15px;
+			border-top-right-radius:15px;
+			text-align:center;
+			position:relative;
+		}
+		.catalog-tab-list ul.tabs li a:hover,
+		.catalog-tab-list ul.tabs li a:active {
+			color:#ff0f09;
+		}
+			.catalog-tab-list ul.tabs li a:after {
+				content:'';
+				display:block;
+				width:24px;
+				height:19px;
+				position:absolute;
+				bottom:0;
+				right:-24px;
+				background:url(images/normal_active.png) no-repeat 0 0;
+				z-index:10;
+			}
+			.catalog-tab-list ul.tabs li.active a:link,
+			.catalog-tab-list ul.tabs li.active a:visited {
+				background: #fff;
+				box-shadow:0 1px 1px rgba(0,0,0,.23);
+				z-index:20;
+			}
+				.catalog-tab-list ul.tabs li.active a:after {
+					content:'';
+					display:block;
+					width:14px;
+					height:33px;
+					position:absolute;
+					bottom:0;
+					right:-14px;
+					background:url(images/after_active.png) no-repeat 0 0;
+					z-index:10;
+				}
+		.catalog-tab-list ul.tabs li.active:after {
+			content:'';
+			position:absolute;
+			width:100%;
+			left:0;
+			bottom:-4px;
+			height:4px;
+			background:#fff;
+		}
+		.catalog-tab-list .catalog-tab-item {
+			display:none;
+		}
+		.catalog-tab-list .catalog-tab-item.active {
+			display:block;
+		}
+	.catalog-tab-container {
+		background:#fff;
+		border-radius:20px;
+		border-top-left-radius:0;
+		box-shadow:0 1px 1px rgba(0,0,0,.23);
+		padding:11px;
+		position:relative;
+		z-index:30;		
+	}
+		.catalog-tab-container:after {
+			content:'';
+			display:block;
+			height:60px;
+			width:100%;
+			position:absolute;
+			left:0;
+			bottom:-60px;
+			background:url(images/big_shadow.png) no-repeat center top;
+		}
+.catalog-tab-container .all-catalog-link {
+	text-align:right;
+}
+	.catalog-tab-container .all-catalog-link a:link,
+	.catalog-tab-container .all-catalog-link a:visited {
+		font-size:16px;
+		color:#ff0101;
+		font-weight:300;
+		text-decoration:none;
+		text-transform:uppercase;
+	}
+	.catalog-tab-container .all-catalog-link a:hover {
+		text-decoration:underline;
+	}
+		.catalog-tab-container .slick-prev,
+		.catalog-tab-container .slick-next,
+		.catalog_element_slider .slick-prev,
+		.catalog_element_slider .slick-next {
+			width:93px;
+			height:121px;
+			top:50%;
+			margin-top:-60px;
+			z-index:100;
+		}
+		.catalog-tab-container .slick-prev,
+		.catalog_element_slider .slick-prev { left:-93px; }
+		.catalog-tab-container .slick-next,
+		.catalog_element_slider .slick-next { right:-93px; }
+	
+	.catalog-tab-container .slick-arrow:before,
+	.catalog_element_slider .slick-arrow:before {
+		width:93px;
+		height:121px;
+		background:url(images/arrow.png) no-repeat 0 0;
+		color:rgba(0,0,0,0);
+		position:absolute;
+		top:0;
+		left:0;
+		border:0;
+	}
+	.catalog-tab-container .slick-arrow:active:before,
+	.catalog_element_slider .slick-arrow:active:before {
+		margin-top:2px;
+	}
+	.catalog-tab-container .slick-arrow.slick-prev:before,
+	.catalog_element_slider .slick-arrow.slick-prev:before {
+		background-position:0 0;
+	}
+	.catalog-tab-container .slick-arrow.slick-prev:hover:before,
+	.catalog_element_slider .slick-arrow.slick-prev:hover:before {
+		background-position:0 -121px;
+	}
+	.catalog-tab-container .slick-arrow.slick-next:before,
+	.catalog_element_slider .slick-arrow.slick-next:before {
+		background-position:-93px 0;
+	}
+	.catalog-tab-container .slick-arrow.slick-next:hover:before,
+	.catalog_element_slider .slick-arrow.slick-next:hover:before {
+		background-position:-93px -121px;
+	}
+	.catalog-tab-container .slick-slider,
+	.catalog_element_slider .slick-slider { margin-bottom:0; }
+	.catalog_element_slider .slick-slide {
+		margin:0 auto;
+	}
+.catalog-left-block {
+	width:207px;
+	float:left;
+}
+.catalog-main-block {
+	overflow:hidden;
+	padding-left:15px;
+	padding-bottom:35px;
+}
+
+.catalog_element_slider .bx_catalog_item_container {
+	transition:all .3s linear;
+}
+.catalog_element_slider .bx_catalog_item_container:hover {
+	transform:translate(0, 5px);
+}
+
+#filter_modile {
+	display:none;
+}
+
+@media screen and (max-width:768px) {
+	.catalog-tab-list ul.tabs li a:link,
+	.catalog-tab-list ul.tabs li a:visited {
+		width:auto;
+		padding:0 10px;
+	}
+	.catalog-tab-list {
+		margin:0 3px;
+	}
+	.catalog-left-block,
+	.catalog-tab-container:after,
+	#catalog_element_form ul li:first-child,
+	#catalog_element_form ul li:last-child {
+		display:none;
+	}
+	.catalog_element_navigate_container ul li {
+		float:none !important;
+		margin:0 0 10px 0 !important;
+		text-align:center;
+	}
+	#filter_modile {
+		display:block;
+		text-align:center;
+		margin-bottom:20px;
+	}
+	#filter_modile .btn { min-width:80%; }
+	#FilterPopup .popup-window-close-icon { display:none; }
+	.bx-filter {
+		width:260px !important;
+	}
+}
+@media screen and (max-width:500px) {
+	.catalog-tab-list ul.tabs li:nth-child(3) {
+		display:none;
+	}
+}
+@media screen and (min-width:500px) and (max-width:768px) {
+	
+}

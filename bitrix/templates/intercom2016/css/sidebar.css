@@ -1,0 +1,123 @@
+#sidebar {
+	position: absolute;
+	left: -75%;
+	width: 75%;
+	height: auto;
+	padding: 20px 0;
+	background: #3e4b52;
+	
+	-webkit-transition: left 0.5s;
+	 -moz-transition: left 0.5s;
+	  -ms-transition: left 0.5s;
+	   -o-transition: left 0.5s;
+		  transition: left 0.5s;
+}
+#sidebar.active {
+	left: 0;
+}
+#sidebar.active ~ .wrapper .inner {
+  margin-right: -75%;
+}
+.wrapper {
+	width: 100%;
+	overflow: hidden;
+}
+.inner {
+	float: right;
+	width: 100%;
+	-webkit-transition: 0.5s;
+	 -moz-transition: 0.5s;
+	  -ms-transition: 0.5s;
+	   -o-transition: 0.5s;
+		  transition: 0.5s;
+}
+#sidebar a:link,
+#sidebar a:visited {
+	color:#fff;
+	font-size:16px;
+}
+	#sidebar_top {
+		margin:0 20px 20px 20px;
+	}
+		#sidebar_top #sidebar_cart {
+			float:right;
+		}
+		#sidebar_top #sidebar_search {
+			margin-right:85px;
+		}
+	#sidebar nav {
+		padding:0 20px 20px 20px;
+		background:url(../images/sidebar_bottom.png) repeat-x bottom;
+		margin-bottom:20px;
+	}
+	#sidebar nav:last-child {
+		background:none;
+		margin-bottom:0;
+		padding-bottom:0;
+	}
+	#sidebar .header-sales {
+		margin-left:27px;
+		text-transform:uppercase;
+	}
+	
+	#sidebar .sidebar_user a {
+		font-size:16px;
+		text-transform:uppercase;
+	}
+	#sidebar .sidebar_user a.login:link,
+	#sidebar .sidebar_user a.login:visited {
+		line-height:19px;
+		color:#fff;
+		text-decoration:none;
+	}
+		#sidebar .sidebar_user a.login span {
+			display:inline-block;
+			vertical-align:top;
+			width:19px;
+			height:19px;
+			background:url(../components/luxar/super/user_block/images/key.png) no-repeat 0 0;			
+		}
+	#sidebar .sidebar_user a.login:hover {
+		color:#de322e;
+		text-decoration:none;
+	}
+		#sidebar .sidebar_user a.login:hover span {
+			background-position:0 -19px;
+		}
+	
+	#sidebar .sidebar_user a.user:link,
+	#sidebar .sidebar_user a.user:visited {
+		line-height:19px;
+		color:#fff;
+		text-decoration:none;
+	}
+		#sidebar .sidebar_user a.user span {
+			display:inline-block;
+			vertical-align:top;
+			width:15px;
+			height:19px;
+			background:url(../components/luxar/super/user_block/images/user.png) no-repeat 0 0;			
+		}
+	#sidebar .sidebar_user a.user:hover {
+		color:#de322e;
+		text-decoration:none;
+	}
+		#sidebar .sidebar_user a.user:hover span {
+			background-position:0 -19px;
+		}
+		
+	#sidebar .sidebar_user a.exit:link,
+	#sidebar .sidebar_user a.exit:visited {
+		line-height:19px;
+		color:#fff;
+		text-decoration:none;
+		display:inline-block;
+		vertical-align:top;
+		width:19px;
+		height:22px;
+		background:url(../components/luxar/super/user_block/images/exit.png) no-repeat 0 0;
+		margin-left:4px;
+	}
+	#sidebar .sidebar_user a.exit:hover {
+		background-position:0 -22px;
+	}

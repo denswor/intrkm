@@ -1,0 +1,10 @@
+.index_slider_container {
+	float:left;
+	margin-right:11px;
+	width:880px;
+}
+.fast_order_container {
+	float:right;
+	width:208px;
+	position:relative;
+}

@@ -1,0 +1,48 @@
+.store_amount {
+  background: #fff;
+  padding: 20px;
+  box-sizing: border-box;
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+
+    td, th {
+      padding: 5px;
+      border: 1px solid #cbcbcb;
+    }
+
+    th {
+      text-align: center;
+      font-weight: bold;
+    }
+
+    td {
+      &.count {
+        text-align: center;
+      }
+    }
+  }
+
+  .basket_container {
+    background: #fff;
+    overflow: auto;
+  }
+
+  .store_cities {
+    margin-bottom: 20px;
+
+    select {
+      display: inline-block;
+      vertical-align: middle;
+      background: #fff;
+      border: 1px solid #cbcbcb;
+      padding: 0 10px;
+      line-height: 30px;
+      height: 30px;
+      -webkit-border-radius: 15px;
+      -moz-border-radius: 15px;
+      border-radius: 15px;
+    }
+  }
+}

@@ -1,0 +1,42 @@
+ul.header-top-menu
+{
+	list-style:none;
+	margin:0;
+	padding:0;
+	position: relative; /*IE bug*/
+}
+ul.header-top-menu li
+{
+	padding:0;
+	margin: 0 31px 0 0;
+	float:left;
+}
+ul.header-top-menu li:last-child {
+	margin-right:0;
+}
+ul.header-top-menu li a
+{
+	color:#52575b;
+	text-decoration:none;
+	font-size:13px;
+}
+ul.header-top-menu li a:visited
+{
+	color:#52575b;
+}
+
+ul.header-top-menu li a:hover,
+ul.header-top-menu li a.selected:link, 
+ul.header-top-menu li a.selected:visited, 
+ul.header-top-menu li a.selected:active, 
+ul.header-top-menu li a.selected:hover
+{
+	color:#de322e;
+}
+ul.header-top-menu li a.selected:link, 
+ul.header-top-menu li a.selected:visited, 
+ul.header-top-menu li a.selected:active, 
+ul.header-top-menu li a.selected:hover
+{
+	font-weight:600;
+}

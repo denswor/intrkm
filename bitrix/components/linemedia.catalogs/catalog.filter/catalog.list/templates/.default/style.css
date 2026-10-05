@@ -1,0 +1,60 @@
+.lm-catalogs-list-wrapper {
+    padding: 10px;
+}
+
+.lm-catalogs-list-wrapper .lm-catalogs-list-element {
+    border: 1px dotted #cccccc;
+    display: inline-block;
+    float: left;
+    font-size: 11px;
+    margin: 15px 5px 0px 10px;
+    overflow: hidden;
+    padding: 10px;
+    position: relative;
+    height: 145px;
+    width: 120px;
+}
+
+.lm-catalogs-list-wrapper .lm-catalogs-list-element:hover {
+    overflow: visible;
+    height: 100% !important:
+    z-index: 10;
+}
+
+.lm-catalogs-list-wrapper .lm-catalogs-list-element .lm-catalogs-list-element-picture {
+    text-align: center;
+    height: 100px;
+}
+
+.lm-catalogs-list-wrapper .lm-catalogs-list-element .lm-catalogs-list-element-media {
+    background-color: #ffffff;
+    border-left: 1px dotted #cccccc;
+    border-right: 1px dotted #cccccc;
+    border-bottom: 1px dotted #cccccc;
+    position: absolute;
+    width: 129px;
+    margin-left: -10px;
+    padding-left: 10px;
+    z-index: 15;
+}
+
+.lm-catalogs-list-wrapper .lm-catalogs-list-paginator {
+    clear: both;
+    padding: 12px 0 0 0;
+    text-align: center;
+}
+
+.lm-catalogs-list-wrapper .lm-catalogs-list-element .props {
+    margin-left: 15px;
+    margin-bottom: 3px;
+}
+
+.lm-catalogs-list-wrapper .lm-catalogs-list-element .subprops {
+    font-size: 10px;
+    color: #777777;
+    margin-bottom: 5px;
+}
+
+.lm-catalogs-list-wrapper .lm-catalogs-list-element .subprops li {
+    line-height: 13px;
+}

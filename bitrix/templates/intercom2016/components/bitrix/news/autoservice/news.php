@@ -1,0 +1,4 @@
+<?
+
+LocalRedirect('/service_center/');
+

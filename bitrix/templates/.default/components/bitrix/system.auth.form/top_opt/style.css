@@ -1,0 +1,65 @@
+#header .contakt {
+	margin-top: 15px !important;
+	}
+#header .lasts .prof {
+	margin-top: -8px;
+	}
+.prof .name_user {
+    position: initial;
+    top: 0;
+    right: 0px;
+    width: auto;
+}
+
+.lasts a {
+    float: left;
+    line-height: 15px;
+}
+
+.prof a {
+    float: none !important;
+}
+
+.lasts {
+    border: 0px none !important;
+    margin-left: 10px;
+    margin-right: 2px !important;
+}
+
+.lasts .prof img {
+    position: relative;
+    left: 0px;
+}
+
+.lasts a {
+    color: #333333;
+    font-size: 11px;
+    text-decoration: underline !important;
+}
+
+.lasts .prof {
+	position: relative; float: right; left: 2px; margin: 1px 0 0 10px; text-align: right; 
+	margin-top: -8px;
+	}
+#header .lasts .prof img {
+	margin: 0;
+	float: none;
+	vertical-align: bottom;	
+	}
+
+#header .contakt .lasts {
+	margin-left: 0;
+	}	
+#header .contakt .balance-c {
+	cursor: pointer;
+	margin-right: 0;
+	/* padding-right: 0; */
+	/* border-right: 0; */
+	}	
+#header .contakt .balance-c .balance-value {
+	color: #E60105;
+	font-weight: bold;
+	}
+#header .contakt .balance-c .balance-value.minus {
+	color: blue;
+	}

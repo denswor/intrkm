@@ -1,0 +1,18 @@
+.otzyvy-item {
+	position: relative;
+	background: #fff;
+	border:1px solid #e9e9e9;
+	border-radius:20px;
+	margin-bottom:20px;
+}
+	.otzyvy-list .otzyvy_title {
+		line-height:37px;
+		background:url(/bitrix/templates/intercom2016/images/top_menu_container_bcg.png);
+		border-top-left-radius:20px;
+		border-top-right-radius:20px;
+		padding:0 25px;
+		color:#fff;
+	}
+	.otzyvy-list .otzyvy_text {
+		padding:10px;
+	}

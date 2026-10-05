@@ -1,0 +1,235 @@
+<?
+if(InGroup(UG_OPT)): $aMenuLinks = Array(
+        Array(
+            "Как сделать заказ в интернет-магазине",
+            "under_construct.php",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Сервисы оптовой страницы",
+            "under_construct.php",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Условия доставки",
+            "usloviya-dostavki_perm.php",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Упаковка товара",
+            "under_construct.php",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Поставщики и сертификаты",
+            "brand/",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Акции",
+            "actions_opt/",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Новости",
+            "news_opt/",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Частые вопросы - Ответы",
+            "questions/",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Видео",
+            "videos/",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Статьи",
+            "articles/",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Приколы",
+            "under_construct.php",
+            Array(),
+            Array(),
+            ""
+        ),
+	);
+elseif($_SESSION['USER_CITY_ID'] == '675'):
+    $aMenuLinks = Array(
+        Array(
+            "Условия доставки",
+            "/info/usloviya-dostavki_perm.php",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Новости",
+            "news/",
+            Array(),
+            Array(),
+            "!InGroup(UG_OPT)"
+        ),
+        Array(
+            "Новости опт",
+            "news_opt/",
+            Array(),
+            Array(),
+            "InGroup(UG_OPT)"
+        ),
+        Array(
+            "Статьи",
+            "articles/",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Видео",
+            "videos/",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Поставщики",
+            "brand/",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Вакансии",
+            "vacancies/",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Вопрос-ответ",
+            "questions/",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Акции",
+            "actions/",
+            Array(),
+            Array(),
+            "!InGroup(UG_OPT)"
+        ),
+        Array(
+            "Акции опт",
+            "actions_opt/",
+            Array(),
+            Array(),
+            "InGroup(UG_OPT)"
+        )
+    );
+else:
+$aMenuLinks = Array(
+    Array(
+        "Условия доставки",
+        "/info/usloviya-dostavki.php",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Гарантия на товар",
+        "/service_center/guarantee.php",
+        Array(),
+        Array(),
+        ""
+    ),
+	Array(
+		"Новости",
+		"news/",
+		Array(),
+		Array(),
+        "!InGroup(UG_OPT)"
+	),
+    Array(
+        "Новости опт",
+        "news_opt/",
+        Array(),
+        Array(),
+        "InGroup(UG_OPT)"
+    ),
+	Array(
+		"Статьи",
+		"articles/",
+		Array(),
+		Array(),
+		""
+	),
+	Array(
+		"Видео",
+		"videos/",
+		Array(),
+		Array(),
+		""
+	),
+	Array(
+		"Поставщики",
+		"brand/",
+		Array(),
+		Array(),
+		""
+	),
+	Array(
+		"Вакансии",
+		"vacancies/",
+		Array(),
+		Array(),
+		""
+	),
+	Array(
+		"Вопрос-ответ",
+		"questions/",
+		Array(),
+		Array(),
+		""
+	),
+	Array(
+		"Акции",
+		"actions/",
+		Array(),
+		Array(),
+        "!InGroup(UG_OPT)"
+	),
+    Array(
+        "Акции опт",
+        "actions_opt/",
+        Array(),
+        Array(),
+        "InGroup(UG_OPT)"
+    )
+);
+endif;
+?>

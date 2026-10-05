@@ -1,0 +1,35 @@
+/*
+@media screen and (max-width: 1279px) {
+      font-size: 23px;
+  }
+*/
+.banners {
+  padding: 20px 0;
+}
+.banners__item {
+  margin-bottom: 10px;
+}
+.banners__item:last-child {
+  margin-bottom: 0;
+}
+.banners__item.with_mobile .banners__desktop {
+  display: block;
+}
+@media screen and (max-width: 749px) {
+  .banners__item.with_mobile .banners__desktop {
+    display: none;
+  }
+}
+.banners__item.with_mobile .banners__mobile {
+  display: none;
+}
+@media screen and (max-width: 749px) {
+  .banners__item.with_mobile .banners__mobile {
+    display: block;
+  }
+}
+.banners__item img {
+  width: 100%;
+}
+
+/*# sourceMappingURL=style.css.map */

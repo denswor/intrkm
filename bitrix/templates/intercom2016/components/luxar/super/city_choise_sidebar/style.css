@@ -1,0 +1,22 @@
+#city_choiser_sidebar {
+}
+	#city_choiser_sidebar .current_city a:link,
+	#city_choiser_sidebar .current_city a:visited {
+		color:#fff;
+		text-decoration:none;
+		text-transform:uppercase;
+	}
+		#city_choiser_sidebar .current_city a span {
+			display:inline-block;
+			vertical-align:top;
+			width:15px;
+			height:21px;
+			background:url(images/current.png) no-repeat 0 0;			
+		}
+	#city_choiser_sidebar .current_city a:hover {
+		color:#de322e;
+		text-decoration:none;
+	}
+		#city_choiser_sidebar .current_city a:hover span {
+			background-position:0 -21px;
+		}

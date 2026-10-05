@@ -1,0 +1,87 @@
+<script>
+  function showPhone() {
+    document.getElementById('phone_muted').style.display = 'none';
+    document.getElementById('phone_original').style.display = 'initial';
+    ym(10572658, 'reachGoal', 'telephone');
+    return false;
+  }
+
+  function showPhone1() {
+    document.getElementById('phone_muted1').style.display = 'none';
+    document.getElementById('phone_original1').style.display = 'initial';
+    ym(10572658, 'reachGoal', 'telephone');
+    return false;
+  }
+
+  function showPhone2() {
+    document.getElementById('phone_muted2').style.display = 'none';
+    document.getElementById('phone_original2').style.display = 'initial';
+    ym(10572658, 'reachGoal', 'telephone');
+    return false;
+  }
+
+  function showPhone3() {
+    document.getElementById('phone_muted3').style.display = 'none';
+    document.getElementById('phone_original3').style.display = 'initial';
+    ym(10572658, 'reachGoal', 'telephone');
+    return false;
+  }
+
+  function showPhone4() {
+    var mask = document.getElementById('phone_mobile');
+    var phone = document.getElementById('phone_mobile_footer');
+
+    if (window.innerWidth < 600) { // 600 - ширина окна браузера
+      if (mask.style.display === 'none') {
+        ym(10572658, 'reachGoal', 'telephone');
+        return true;
+      }
+      else {
+        mask.style.display = 'none';
+        phone.style.display = 'initial';
+        return false;
+      }
+    }
+
+    mask.style.display = 'none';
+    phone.style.display = 'initial';
+
+    ym(10572658, 'reachGoal', 'telephone');
+    return false;
+
+  }
+
+  function showPhoneFooter() {
+    document.getElementById('phone_footer').style.display = 'none';
+    document.getElementById('phone_original_footer').style.display = 'initial';
+    ym(10572658, 'reachGoal', 'telephone');
+    return false;
+  }
+
+  function showTel(hidden_id, phone_id, goal) {
+
+    var mask = document.getElementById(hidden_id);
+    var phone = document.getElementById(phone_id);
+
+    if (window.innerWidth < 600) { // 600 - ширина окна браузера
+      if (mask.style.display === 'none') {
+        ym(10572658, 'reachGoal', goal);
+        return true;
+      }
+      else {
+        mask.style.display = 'none';
+        phone.style.display = 'initial';
+        return false;
+      }
+    }
+
+    mask.style.display = 'none';
+    phone.style.display = 'initial';
+
+    ym(10572658, 'reachGoal', goal);
+    return false;
+  }
+
+</script>
+<a href="tel:+73517779127" class="text-primary text-decoration-none h6 mb-0" id="phone_mobile" onclick="return showTel('phone_mobile', 'phone_mobile_footer', 'telephone');"><i class="fa fa-phone pr-1" aria-hidden="true"></i>+7(351) 777-XX-XX</a>
+<a href="tel:+73517779127" class="text-primary text-decoration-none h6 mb-0" id="phone_mobile_footer" style="display: none;" onclick="return showTel('phone_mobile', 'phone_mobile_footer', 'telephone');"><i class="fa fa-phone pr-1" aria-hidden="true"></i>+7(351) 777-91-27</a>

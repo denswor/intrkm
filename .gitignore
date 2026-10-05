@@ -1,0 +1,22 @@
+# Ядро Битрикса: не отслеживаем, кроме нужного
+/bitrix/*
+!/bitrix/templates/
+!/bitrix/php_interface/
+!/bitrix/components/
+/bitrix/components/bitrix/
+
+# Доступы к базе
+/bitrix/php_interface/dbconn.php
+
+# Загрузки и кеши
+/upload/
+
+# Серверный .htaccess отличается от локального
+/.htaccess
+/.htaccess.restore
+
+# Служебное
+.DS_Store
+.idea/
+.vscode/
+*.log

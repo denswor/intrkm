@@ -1,0 +1,19 @@
+.lm-catalogs-sections-wrapper {
+    margin: 10px;
+}
+.lm-catalogs-sections-wrapper .lm-catalogs-sections-list > ul{
+	margin:0;
+}
+.lm-catalogs-sections-wrapper .lm-catalogs-sections-list > ul > li > a {
+	font-weight:bold;
+	text-decoration:underline;
+}
+.lm-catalogs-sections-wrapper .lm-catalogs-sections-list > ul > li > ul{
+	margin-left:20px;
+}
+.lm-catalogs-sections-wrapper .lm-catalogs-sections-list > ul > li > ul > li > ul{
+	margin-left:20px;
+}
+.active > ul > li > ul{
+	display:none;
+}

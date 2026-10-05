@@ -1,0 +1,54 @@
+.cart_steps_container {
+	margin-bottom:20px;
+}
+	.cart_steps_container ul {
+		margin:0;
+		padding:0;
+	}
+		.cart_steps_container ul li {
+			margin:0 0 0 -2px;
+			padding:0 0 0 15px;
+			list-style-type:none;
+			float:left;
+			text-align:center;
+			font-size:20px;
+			font-style:italic;
+			width:353px;
+			height:49px;
+			line-height:49px;
+			background:url(images/bcg.png) no-repeat 0 0;
+			position:relative;
+			color:#323232;
+		}
+		.cart_steps_container ul li.current { 
+			background-position:0 -49px; 
+			color:#fff;
+		}
+			.cart_steps_container ul li a:link,
+			.cart_steps_container ul li a:visited {
+				display:block;
+				width:353px;
+				height:49px;
+				position:absolute;
+				top:0;
+				left:0;
+			}
+			.cart_steps_container ul li span {
+				display:inline-block;
+				width:42px;
+				line-height:42px;
+				border:1px solid #838383;
+				font-size:36px;
+				color:#393939;
+				text-align:center;
+				border-radius:21px;
+				position:absolute;
+				left:25px;
+				top:2px;
+				font-style:normal;
+			}
+			
+			.cart_steps_container ul li.current span,
+			.cart_steps_container ul li.selected span {
+				background:#fff;
+			}

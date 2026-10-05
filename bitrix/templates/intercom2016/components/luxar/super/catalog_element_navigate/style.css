@@ -1,0 +1,91 @@
+.catalog_element_navigate_container {
+	margin-bottom:15px;
+}
+	.catalog_element_navigate_container ul {
+		margin:0;
+		padding:0;
+	}
+		.catalog_element_navigate_container ul li {
+			margin:0 20px 0 0;
+			padding:0;
+			float:left;
+			list-style-type:none;
+			line-height:36px;
+			color:#757575;
+			font-size:12px;
+		}
+			.catalog_element_navigate_container ul li:last-child {
+				margin-right:0;
+			}
+			
+			.catalog_element_navigate_container ul li a.vid {
+				display:inline-block;
+				border:1px solid #d0d0d0;
+				line-height:34px;
+				width:34px;
+				text-align:center;
+				border-radius:5px;
+				margin-left:5px;
+			}
+				.catalog_element_navigate_container ul li a.vid span {
+					display:inline-block;
+					background:url(images/icons.png) no-repeat 0 0;
+					vertical-align:middle;
+				}
+				.catalog_element_navigate_container ul li a.line span {
+					background-position:0 0;
+					width:16px;
+					height:13px;
+				}
+					.catalog_element_navigate_container ul li a.line:hover span,
+					.catalog_element_navigate_container ul li a.line.selected span { background-position:0 -13px; }
+				.catalog_element_navigate_container ul li a.block span {
+					background-position:-16px 0;
+					width:20px;
+					height:17px;
+				}
+					.catalog_element_navigate_container ul li a.block:hover span,
+					.catalog_element_navigate_container ul li a.block.selected span { background-position:-16px -17px; }
+			
+			.catalog_element_navigate_container ul li select {
+				border:1px solid #d0d0d0;
+				line-height:34px;
+				height:34px;
+				padding:0 5px;
+				background:#fff;
+				border-radius:5px;
+				display:inline-block;
+				margin-left:5px;
+			}
+		.catalog_element_navigate_container ul li.compare {
+			
+		}
+			.catalog_element_navigate_container ul li.compare a:link,
+			.catalog_element_navigate_container ul li.compare a:visited {
+				display:inline-block;
+				border:1px solid #de322e;
+				line-height:34px;
+				border-radius:5px;
+				margin-left:5px;
+				background:#fff;
+				padding:0 15px;
+				text-decoration:none;
+			}
+				.catalog_element_navigate_container ul li.compare a span {
+					display:inline-block;
+					line-height:25px;
+					min-width:25px;
+					text-align:center;
+					color:#fff;
+					background:#de322e;
+					vertical-align:middle;
+					border-radius:18px;
+				}
+			.catalog_element_navigate_container ul li.compare a#emptycompare {
+				border:1px solid #d0d0d0;
+				color:#d0d0d0;
+			}
+		.catalog_element_navigate_container ul li.count_elements {
+			float:right;
+			margin-right:10px;
+		}

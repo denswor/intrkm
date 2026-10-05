@@ -1,0 +1,1 @@
+<a href="/dakar/"><img src="/dakar/include/logo.jpg"  /></a>

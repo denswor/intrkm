@@ -1,0 +1,1 @@
+<?php$MESS['LM_CATALOGS_MIN_PRICE_TITLE'] = 'Строка для отображения';$MESS['LM_CATALOGS_ROUND_PRICE_TITLE'] = 'Окгрулять цены';$MESS['LM_CATALOGS_MIN_PRICE_FROM'] = 'От';

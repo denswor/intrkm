@@ -1,0 +1,7 @@
+Array
+(
+    [BRANCH_ID] => Челябинск, ТРК Викинг, пр. Победы, 390а
+    [FIO] => Дмитрий
+    [EMAIL] => suworow.dmitr@yandex.ru
+    [PHONE] => +7 (951) 440-94-94
+)

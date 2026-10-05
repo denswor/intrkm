@@ -1,0 +1,68 @@
+#header_user_block {
+	float:right;
+}
+	#header_user_block a.login:link,
+	#header_user_block a.login:visited {
+		line-height:19px;
+		color:#c7c7c7;
+		text-decoration:none;
+	}
+		#header_user_block a.login span {
+			display:inline-block;
+			vertical-align:top;
+			width:19px;
+			height:19px;
+			background:url(images/key.png) no-repeat 0 0;			
+		}
+	#header_user_block a.login:hover {
+		color:#de322e;
+		text-decoration:none;
+	}
+		#header_user_block a.login:hover span {
+			background-position:0 -19px;
+		}
+	
+	#header_user_block a.user:link,
+	#header_user_block a.user:visited {
+		line-height:19px;
+		color:#c7c7c7;
+		text-decoration:none;
+	}
+		#header_user_block a.user span {
+			display:inline-block;
+			vertical-align:top;
+			width:15px;
+			height:19px;
+			background:url(images/user.png) no-repeat 0 0;			
+		}
+	#header_user_block a.user:hover {
+		color:#de322e;
+		text-decoration:none;
+	}
+		#header_user_block a.user:hover span {
+			background-position:0 -19px;
+		}
+		
+	#header_user_block a.exit:link,
+	#header_user_block a.exit:visited {
+		line-height:19px;
+		color:#c7c7c7;
+		text-decoration:none;
+		display:inline-block;
+		vertical-align:top;
+		width:19px;
+		height:22px;
+		background:url(images/exit.png) no-repeat 0 0;
+		margin-left:4px;
+	}
+	#header_user_block a.exit:hover {
+		background-position:0 -22px;
+	}
+	form.change_person select {
+		font-size: 12px;
+	}
+	select[name="person_type"] {
+		background: transparent;
+		border: none;
+		outline: none;
+	}

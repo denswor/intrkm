@@ -1,0 +1,26 @@
+#lm-auto-branches-manager-cabinet td {
+    padding: 5px;
+    vertical-align: middle;
+}
+
+#lm-auto-branches-manager-cabinet table td.field {
+    text-align: right;
+}
+
+#lm-auto-branches-manager-cabinet table td.value {
+    padding: 5px 5px 5px 10px;
+    text-align: left;
+}
+
+#lm-auto-branches-manager-cabinet .logo {
+    clear: both;
+    width: 100px;
+}
+
+#lm-auto-branches-manager-cabinet input, textarea, select {
+    margin: 0px 0px 1px 0px;
+}
+
+#lm-auto-branches-manager-cabinet .logo {
+    margin-bottom: 5px;
+}

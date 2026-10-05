@@ -1,0 +1,68 @@
+<?
+    $aMenuLinks = Array(
+        Array(
+            "Условия доставки",
+            "/info/usloviya-dostavki.php",
+            Array(),
+            Array(),
+            "!InGroup(UG_OPT)"
+        ),
+        Array(
+            "Новости",
+            "news/",
+            Array(),
+            Array(),
+            "!InGroup(UG_OPT)"
+        ),
+        Array(
+            "Новости опт",
+            "news_opt/",
+            Array(),
+            Array(),
+            "InGroup(UG_OPT)"
+        ),
+        Array(
+            "Статьи",
+            "articles/",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Видео",
+            "videos/",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Поставщики",
+            "brand/",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Вопрос-ответ",
+            "questions/",
+            Array(),
+            Array(),
+            ""
+        ),
+        Array(
+            "Акции",
+            "actions/",
+            Array(),
+            Array(),
+            "!InGroup(UG_OPT)"
+        ),
+        Array(
+            "Акции опт",
+            "actions_opt/",
+            Array(),
+            Array(),
+            "InGroup(UG_OPT)"
+        )
+    );
+
+?>

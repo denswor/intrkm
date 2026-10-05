@@ -1,0 +1,132 @@
+ul.popular-element-list {
+	margin:0;
+	padding:0;
+}
+	ul.popular-element-list li {
+		margin:0 15px 35px 0;
+		padding:0;
+		float:left;
+		list-style-type:none;
+		position:relative;
+	}
+	ul.popular-element-list li:nth-child(5n) {
+		margin-right:0;
+	}
+		ul.popular-element-list li:after {
+			content:'';
+			display:block;
+			width:100%;
+			height:20px;
+			background:url(images/shadow.png) no-repeat center top;
+			position:absolute;
+			bottom:-20px;
+			left:0;
+		}
+		ul.popular-element-list li a:link,
+		ul.popular-element-list li a:visited {
+			text-decoration:none;
+			display:block;
+			width:205px;
+			height:243px;
+			background:#fff;
+			border:1px solid #e6e6e6;
+			border-top:0;
+			border-bottom:0;
+			border-radius:20px;
+			transition:all .3s linear;
+		}
+		ul.popular-element-list li a:hover {
+			transform:translate(0,-10px);
+		}
+			ul.popular-element-list li a .title_container {
+				height:39px;
+				display:block;
+				overflow:hidden;
+			}
+			ul.popular-element-list li a .title {
+				line-height:1.2em;
+				text-align:center;
+				color:#000;
+				text-transform:uppercase;
+				display:table-cell;
+				transition:all .3s linear;
+				padding:5px 10px;
+				height:32px;
+				vertical-align:middle;
+				width:223px;
+				overflow:hidden;
+			}
+				ul.popular-element-list li a:hover .title { color:#ff0f09; }
+			ul.popular-element-list li a .image {
+				display:block;
+				height:161px;
+				background-repeat:no-repeat;
+				background-position: center center;
+				background-size:contain;
+				background-origin:content-box;
+				padding:10px;
+			}
+			ul.popular-element-list li a .counts {
+				line-height:27px;
+				text-align:left;
+				font-size:12px;
+				border-bottom-left-radius:20px;
+				border-bottom-right-radius:20px;
+				background:url(../../../../images/top_menu_container_bcg.png);
+				color:#a7a7a7;
+				display:block;
+				padding:0 16px;
+			}
+				ul.popular-element-list li a .counts span {
+					color:#fff;
+				}
+			ul.popular-element-list li a .readmore {
+				font-size:12px;
+				color:#de322e;
+				position:absolute;
+				right:3px;
+				bottom:30px;
+			}
+@media screen and (max-width:500px) {
+	ul.popular-element-list li:nth-child(1),
+	ul.popular-element-list li:nth-child(2) {
+		display:block;
+	}
+	ul.popular-element-list li:nth-child(2n) {
+		margin-right:0;
+	}
+	ul.popular-element-list li {
+		padding:0 1%;
+		width:47%;
+	}
+}
+@media screen and (min-width:500px) and (max-width:768px) {
+	ul.popular-element-list li:nth-child(1),
+	ul.popular-element-list li:nth-child(2),
+	ul.popular-element-list li:nth-child(3) {
+		display:block;
+	}
+	ul.popular-element-list li {
+		padding:0 1%;
+		width:31%;
+	}
+}
+@media screen and (max-width:768px) {
+	ul.popular-element-list li {
+		display:none;
+		margin:0;
+	}
+	ul.popular-element-list li a:link,
+	ul.popular-element-list li a:visited {
+		width:100%;
+	}
+	ul.popular-element-list li:after {
+		display:none;
+	}
+	.popularnye_tovary_container  {
+		padding-bottom:0;
+	}
+	ul.popular-element-list li a:hover {
+		transform:none;
+	}
+}

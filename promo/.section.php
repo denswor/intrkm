@@ -1,0 +1,6 @@
+<?
+$sSectionName = "Промоакции";
+$arDirProperties = Array(
+
+);
+?>

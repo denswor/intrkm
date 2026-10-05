@@ -1,0 +1,67 @@
+.manufacturer_block {
+	
+}
+.manufacturer_block h3 {
+	border-bottom:1px solid #7E7E7E;
+	
+}
+	.manufacturer_block ul.options_top {
+		margin:0;
+		padding:0;
+		float:right;
+	}
+		.manufacturer_block ul.options_top li {
+			margin:0;
+			padding:0;
+			list-style-type:none;
+		}
+			.manufacturer_block ul.options_top li a:link,
+			.manufacturer_block ul.options_top li a:visited {
+				text-decoration:none;
+				font-weight:600;
+			}
+			.manufacturer_block ul.options_top li a:hover {
+				text-decoration:underline;
+			}
+	.manufacturer_block ul.options_bottom {
+		margin:0;
+		padding:0;
+	}
+		.manufacturer_block ul.options_bottom li {
+			margin:0;
+			padding:0;
+			list-style-type:none;
+		}
+			.manufacturer_block ul.options_bottom li a:link,
+			.manufacturer_block ul.options_bottom li a:visited {
+				text-decoration:none;
+				font-weight:600;
+			}
+			.manufacturer_block ul.options_top li a:hover {
+				text-decoration:underline;
+			}
+.manufacturer_list {
+	display:none;
+}
+	.manufacturer_list ul {
+		margin:0;
+		padding:0;
+	}
+		.manufacturer_list ul li {
+			margin:0 0 5px 0;
+			padding:0;
+			list-style-type:none;
+			float:left;
+			width:14%;
+			margin-right:2%;
+		}
+			.manufacturer_list ul li a:link,
+			.manufacturer_list ul li a:visited {
+				text-decoration:none;
+			}
+			.manufacturer_list ul li a:hover {
+				text-decoration:underline;
+			}
+.manufacturer_block .hide {
+	display:none;
+}

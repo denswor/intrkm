@@ -1,0 +1,51 @@
+.box-auth-type {
+    display: flex;
+    margin: 0 auto;
+    max-width: 538px;
+    padding: 2rem;
+    flex-wrap: wrap;
+}
+.box-auth-type > .box-auth-item {
+    flex: 0 0 42%;
+    padding: 0 1rem;
+}
+.box-auth-type > .box-auth-head {
+    flex: 0 0 100%;
+    text-align: center;
+}
+.box-auth-type > .box-auth-item > .btn-auth {
+    padding: 1rem 2rem;
+    text-align: center;
+    border: 1px solid #757575;
+    text-decoration: none;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    max-height: 30px;
+    border-radius: 4px;
+    background: #f4f4f4;
+    color: #de322e;
+}
+
+.box-auth-type > .box-auth-item > .btn-auth:hover {
+    background: #de322e;
+    color: #FFF;
+}
+
+@media screen and (max-width: 768px) {
+    .box-auth-type > .box-auth-item {
+        flex: 0 0 100%;
+        padding: 0 1rem;
+        margin-bottom: 1rem;
+    }
+    .box-auth-type > .box-auth-item > a{
+        justify-content: center;
+    }
+    .box-auth-type {
+        max-width: 85%;
+        width: 85%;
+        padding: 1rem;
+        clear: both;
+        margin: 0;
+    }
+}

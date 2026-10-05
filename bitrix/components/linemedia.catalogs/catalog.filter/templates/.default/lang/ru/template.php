@@ -1,0 +1,7 @@
+<?php
+
+$MESS['LM_CATALOGS_FILTER_TITLE'] = 'Фильтр по параметрам';
+$MESS['LM_CATALOGS_FILTER_SUBMIT_TITLE'] = 'Подобрать';
+$MESS['LM_CATALOGS_FILTER_RESET_TITLE'] = 'Сбросить';
+$MESS['LM_CATALOG_FILTER_SELECTED'] = 'Подобрано';
+$MESS['LM_CATALOGS_FILTER_ALL'] = 'все';

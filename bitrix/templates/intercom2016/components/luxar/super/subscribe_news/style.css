@@ -1,0 +1,49 @@
+.subscribe-container .title {
+	text-align:center;
+	font-size:16px;
+	text-transform:uppercase;
+	color:#414141;
+	float:left;
+	font-weight:300;
+	line-height:46px;
+	margin-right:10px;
+}
+.subscribe-container .email-text-container {
+	float:left;
+	line-height:42px;
+}
+.subscribe-container .email-text-container input[type="text"] {
+	border:0;
+	background:#f4f4f4;
+	padding:0 10px;
+	font-size:16px;
+	border-radius:20px;
+	width:570px;
+	text-transform:uppercase;
+	box-shadow:0 1px 3px rgba(0,0,0,.35) inset;
+	line-height:36px;
+	vertical-align:middle;
+	font-weight:300;
+}
+@media screen and (max-width:768px) {
+	.subscribe-container .email-text-container input[type="text"] {
+		width:80%;
+	}
+	.subscribe-container .title {
+		float:none;
+		margin:0;
+		line-height:1.2em;
+	}
+	.subscribe-container {
+		text-align:center;
+	}
+	.subscribe-container .email-text-container {
+		float:none;
+	}
+}
+@media screen and (max-width:500px) {
+	
+}
+@media screen and (min-width:500px) and (max-width:768px) {
+	
+}

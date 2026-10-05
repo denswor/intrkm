@@ -1,0 +1,184 @@
+/* ФОРМА ОБРАТНОГО ЗВОНКА */
+.popup-window,
+.popup-window-content-row .popup-window-center-column {
+	background:rgba(0,0,0,0);
+	box-shadow:none;
+	border:none;
+	border-radius:0;
+}
+a.popup-window-close-icon {
+	background:url(../images/popup-close.png) no-repeat 0 0;
+	width:18px;
+	height:18px;
+	position:absolute;
+	top:21px;
+	right:27px;
+	transition:transform .4s ease;
+}
+a.popup-window-close-icon:hover {
+	background:url(../images/popup-close.png) no-repeat 0 -18px;
+	transform:rotate(180deg);
+}
+.popup-form {
+	background:#fff;
+	height:auto;
+	box-shadow:0 0 16px rgba(0,0,0,.85);
+	border-radius:15px;
+}
+.popup-form .popup-form-container {
+	width:500px;
+	position:relative;
+	border-radius:4px;
+}
+@media screen and (max-width:768px) {
+	.popup-form .popup-form-container {
+		width:auto;
+		max-width:500px;
+		min-width:300px;
+	}
+}
+.popup-form .popup-form-container form {
+	position:relative;
+}
+.popup-form .form-text {
+	padding:19px;
+}
+.popup-form .form-text input::-webkit-input-placeholder,
+.popup-form .form-text textarea::-webkit-input-placeholder {
+	color:#1c313a;
+}
+.popup-form .form-text input:-moz-placeholder,
+.popup-form .form-text textarea:-moz-placeholder {
+	color:#1c313a;
+}
+.popup-form h2,
+.popup-window-titlebar {
+	color:#ffffff;
+	font-size:24px;
+	height:48px;
+	line-height:48px;
+	text-align:left;
+	padding:0 24px;
+	margin:0;
+	font-weight:normal;
+	font-style:normal;
+	text-overflow:ellipsis;
+	white-space:nowrap;
+	overflow:hidden;
+	background:url(../images/popup-header-bcg.png);
+	
+	border-top-left-radius:13px;
+	border-top-right-radius:13px;
+}
+
+.popup-form .form-line {
+	margin-bottom:19px;
+}
+.popup-form .form-line.form-line-text {
+	margin:-9px 0 9px 0;
+	color:#7f868e;
+	font-size:12px;
+}
+
+.form-line input[type="text"],
+.form-line input[type="password"],
+.form-line input[type="date"],
+.form-line textarea,
+.form-line select {
+	border:1px solid #c9c9c9;
+	background:#fff;
+	padding:0 10px;
+	color:#1c313a;
+	width:95%;
+	border-radius:6px;
+	font-size:12px;
+	height:36px;
+	line-height:36px;
+}
+.form-line textarea {
+	height:100px;
+}
+.popup-window .button-container {
+	text-align:left;
+}
+.popup-window-overlay {
+	opacity:.7 !important;
+}
+/* КОНЕЦ ФОРМА ОБРАТНОГО ЗВОНКА */
+
+
+.popup-window.popup-window-titlebar .popup-window-top-row .popup-window-left-column,
+.popup-window.popup-window-titlebar .popup-window-top-row .popup-window-right-column,
+.popup-window.popup-window-titlebar .popup-window-top-row .popup-window-center-column {
+	border:0;
+	border-radius:0;
+	background:none;
+	height:48px;
+	line-height:48px;
+	box-shadow:none;
+	padding:0
+}
+.popup-window.popup-window-titlebar .popup-window-top-row,
+.popup-window.popup-window-titlebar .popup-window-left-column,
+.popup-window.popup-window-titlebar .popup-window-right-column {
+	width:0;
+	padding:0
+}
+.popup-window.popup-window-titlebar .popup-window-left-spacer,
+.popup-window.popup-window-titlebar .popup-window-right-spacer {
+	display:none;
+}
+.popup-window.popup-window-titlebar div.popup-window-titlebar {
+	color:#ffffff;
+	font-size:24px;
+	height:48px;
+	line-height:48px;
+	text-align:left;
+	padding:0 24px;
+	margin:0;
+	font-weight:normal;
+	font-style:normal;
+	text-overflow:ellipsis;
+	white-space:nowrap;
+	overflow:hidden;
+	background:url(../images/popup-header-bcg.png);
+	
+	border-top-left-radius:13px;
+	border-top-right-radius:13px;
+	
+	text-transform:uppercase;
+}
+.popup-window-close-icon.popup-window-titlebar-close-icon {
+	top:12px !important;
+	right:22px !important;
+}
+.popup-window.popup-window-titlebar .popup-window-content {
+	background:#fff;
+	padding:0;
+	margin:0;
+}
+.popup-window .popup-window-buttons {
+	background:#fff;
+	padding:10px;
+	margin:0;
+	
+	border-bottom-left-radius:13px;
+	border-bottom-right-radius:13px;
+}
+.popup-window .popup-window-hr.popup-window-buttons-hr {
+	display:none;
+}
+.popup-window p {
+	margin:0;
+	padding:20px;
+}
+.popup-form .form-text p,
+.popup-form .form-text h3 {
+	padding:0;
+	margin: 0 0 10px 0;
+}
+.popup-window-with-titlebar .popup-window-content, .popup-window-content-gray .popup-window-content,
+.popup-window-buttons {
+	background:#fff;
+}
+.popup-window-content { background:transparent; }

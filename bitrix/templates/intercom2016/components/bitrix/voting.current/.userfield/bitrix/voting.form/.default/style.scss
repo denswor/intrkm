@@ -1,0 +1,25 @@
+.bx-vote-bar {
+  .bx-vote-block-input-wrap {
+    display: flex;
+
+    label {
+      float: none;
+      width: auto;
+
+      img {
+        max-width: 200px;
+
+        @media screen and (max-width: 500px){
+          max-width: 100px;
+
+        }
+      }
+    }
+  }
+}
+
+.bx-vote-question-image {
+  img {
+    max-width: 100%;
+  }
+}

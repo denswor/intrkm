@@ -1,0 +1,41 @@
+.search-form {
+	position:relative;
+}
+.search-form input[type="text"] {
+	border:0;
+	color:#fff;
+	font-size:14px;
+	width:143px;
+	height:28px;
+	border:0;
+	background:url(images/bcg.png) no-repeat 0 0;
+	text-align:right;
+	font-style:italic;
+	padding:0 20px;
+}
+.search-form input[type="submit"] {
+	border:0;
+	background:url(images/lupa.png) no-repeat center center;
+	position:absolute;
+	left:9px;
+	top:17px;
+	width:18px;
+	height:18px;
+	padding:3px;
+}
+.search-form input[type="text"]::-webkit-input-placeholder {
+	color:#5e9ab1;
+	text-transform:lowercase;
+}
+.search-form input[type="text"]::-moz-placeholder {
+	color:#5e9ab1;
+	text-transform:lowercase;
+}
+.search-form input[type="text"]:-moz-placeholder {
+	color:#5e9ab1;
+	text-transform:lowercase;
+}
+.search-form input[type="text"]:-ms-input-placeholder {
+	color:#5e9ab1;
+	text-transform:lowercase;
+}

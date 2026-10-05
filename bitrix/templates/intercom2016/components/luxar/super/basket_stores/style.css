@@ -1,0 +1,297 @@
+/*
+@media screen and (max-width: 1279px) {
+      font-size: 23px;
+  }
+*/
+.basket_stores {
+  margin-bottom: 30px;
+}
+@media screen and (max-width: 749px) {
+  .basket_stores {
+    margin-bottom: 0;
+  }
+}
+.basket_stores h2 {
+  color: #083f5d;
+  text-align: center;
+  font-size: 32px;
+  font-style: italic;
+  font-weight: 400;
+  margin: 0 0 20px 0;
+  padding: 0;
+  line-height: 1em;
+}
+.basket_stores__table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+@media screen and (max-width: 749px) {
+  .basket_stores__table table {
+    display: none;
+  }
+}
+.basket_stores__table table th {
+  text-align: center;
+  font-weight: normal;
+  color: #fff;
+  background-color: #393939;
+  padding: 13px;
+  border-right: 1px solid #000;
+  border-left: 1px solid #6f6f6f;
+  font-size: 12px;
+}
+.basket_stores__table table tr {
+  background: #fff;
+}
+.basket_stores__table table tr:nth-child(odd) {
+  background: #FAFAFA;
+}
+.basket_stores__table table td {
+  padding: 13px;
+  font-size: 14px;
+  border-right: 1px solid #dde8eb;
+  border-left: 1px solid #fff;
+  font-style: italic;
+  font-weight: 600;
+}
+.basket_stores__table table td.name a {
+  color: #000;
+  text-decoration: none;
+  font-family: "OpenSans", Arial, sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+.basket_stores__table table td.name a:hover {
+  text-decoration: none;
+  color: #ff130e;
+}
+.basket_stores__table_mobile {
+  display: none;
+}
+@media screen and (max-width: 749px) {
+  .basket_stores__table_mobile {
+    display: block;
+  }
+}
+.basket_stores__amount_item {
+  display: flex;
+  align-items: center;
+}
+.basket_stores__amount_item .icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  margin-right: 6px;
+  border-radius: 16px;
+  min-width: 16px;
+}
+.basket_stores__amount_item.positive .icon {
+  background-color: #8FAB78;
+}
+.basket_stores__amount_item.privezem {
+  font-size: 12px;
+}
+.basket_stores__amount_item.privezem .icon {
+  background-color: #FFB800;
+}
+.basket_stores__amount_item.negative {
+  color: #DE3C36;
+}
+.basket_stores__amount_item.negative .icon {
+  background-color: #DE3C36;
+}
+.basket_stores__amount_item .text {
+  color: #666666;
+  line-height: 1em;
+}
+.basket_stores__amount_item .text span {
+  display: block;
+}
+.basket_stores__button td {
+  text-align: center;
+}
+.basket_stores__button td span,
+.basket_stores__button td a {
+  text-decoration: none;
+  display: block;
+  text-align: center;
+  background: #5C7684;
+  color: #fff;
+  font-size: 14px;
+  text-transform: uppercase;
+  line-height: 1.1em;
+  border-radius: 10px;
+  padding: 5px 10px;
+  font-family: "OpenSans", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+.basket_stores__button td span:hover, .basket_stores__button td span.active,
+.basket_stores__button td a:hover,
+.basket_stores__button td a.active {
+  background: #DE3C36;
+}
+.basket_stores__text {
+  padding: 20px 0;
+  text-align: center;
+  font-style: italic;
+  font-size: 18px;
+  font-weight: 600;
+  color: #083F5D;
+}
+.basket_stores__text div {
+  color: #DE322E;
+}
+.basket_stores__text a:link, .basket_stores__text a:visited {
+  color: #DE322E;
+  text-decoration: underline;
+  font-weight: bold;
+  font-size: 19px;
+}
+.basket_stores__text a:hover {
+  text-decoration: none;
+}
+.basket_stores__map {
+  box-shadow: 0 4px 20px rgba(34, 77, 96, 0.35);
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  overflow: hidden;
+}
+.basket_stores__stores {
+  padding: 10px;
+}
+.basket_stores__stores_item {
+  margin-bottom: 10px;
+  border: 1px solid #BEBEBE;
+  padding: 15px;
+}
+.basket_stores__stores_item .address {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.basket_stores__stores_item .button {
+  padding-top: 10px;
+}
+.basket_stores__stores_item .button span,
+.basket_stores__stores_item .button a {
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  background: #5C7684;
+  color: #fff;
+  font-size: 14px;
+  line-height: 1em;
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-family: "OpenSans", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+}
+.basket_stores__stores_item .button span:hover, .basket_stores__stores_item .button span.active,
+.basket_stores__stores_item .button a:hover,
+.basket_stores__stores_item .button a.active {
+  background: #DE3C36;
+}
+
+.percent {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 auto;
+}
+.percent__td {
+  text-align: center;
+}
+.percent__line {
+  width: 49px;
+  height: 5px;
+  border-radius: 6px;
+  background: #B1BEC6;
+  margin-right: 9px;
+  position: relative;
+}
+.percent__line span {
+  background: linear-gradient(90deg, #D30909 50%, #950000 94%);
+  display: block;
+  width: 0;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-radius: 6px;
+}
+.percent__title {
+  color: #666666;
+  font-size: 12px;
+}
+
+@media screen and (max-width: 749px) {
+  .cart_steps_container {
+    padding: 10px 10px 10px 20px;
+  }
+}
+.tabs {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding: 0 20px;
+}
+@media screen and (max-width: 749px) {
+  .tabs {
+    flex-wrap: wrap;
+  }
+}
+.tabs__item {
+  width: calc(50% - 10px);
+  position: relative;
+  text-align: center;
+  text-decoration: none !important;
+  color: #323232;
+  font-size: 20px;
+  font-style: italic;
+  height: 49px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@media screen and (max-width: 749px) {
+  .tabs__item {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
+.tabs__item span {
+  display: inline-block;
+  position: relative;
+  z-index: 1;
+}
+.tabs__item:before {
+  content: "";
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  left: 0;
+  top: 0;
+  transform: skew(36deg);
+  border-radius: 13px;
+  border: 1px solid #de322e;
+}
+.tabs__item:hover, .tabs__item.active {
+  color: #fff;
+}
+.tabs__item:hover:before, .tabs__item.active:before {
+  background: #de322e;
+}
+.tabs__item.disabled {
+  pointer-events: none;
+  opacity: 0.3;
+}
+
+.disabled {
+  pointer-events: none;
+}
+
+/*# sourceMappingURL=style.css.map */

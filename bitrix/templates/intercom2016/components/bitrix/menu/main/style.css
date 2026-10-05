@@ -1,0 +1,83 @@
+ul.main-menu
+{
+	list-style:none;
+	margin:0;
+	padding:0 0 0 65px;
+}
+ul.main-menu li.main-menu-item
+{
+	padding:0;
+	margin: 0;
+	float:left;
+}
+ul.main-menu li.main-menu-item:last-child {
+	margin-right:0;
+}
+ul.main-menu li.main-menu-item .button a:link,
+ul.main-menu li.main-menu-item .button a:visited {
+	color:#fff;
+	text-decoration:none;
+	font-size:12px;
+	text-transform:uppercase;
+	display:block;
+	position:relative;
+	padding:0 24px;
+	transition:color .3s linear;
+}
+ul.main-menu li.main-menu-item .button a:hover {
+	color:#ff0f09;
+}
+ul.main-menu li.main-menu-item:first-child .button a {
+	padding-left:0;
+}
+ul.main-menu li.main-menu-item:first-child .button a span {
+	display:inline-block;
+	margin-right:15px;
+	width:24px;
+	height:18px;
+	background:url(images/burger.png) no-repeat 0 0;
+	vertical-align:middle;
+	margin-bottom:2px;
+	transition:all .3s linear;
+}
+ul.main-menu li.main-menu-item:first-child .button a:hover span {
+	/*background-position:0 -18px;*/
+	transform:rotateX(0deg) rotateY(360deg) rotateZ(0deg);
+}
+ul.main-menu li.main-menu-item .button a.selected:link, 
+ul.main-menu li.main-menu-item .button a.selected:visited, 
+ul.main-menu li.main-menu-item .button a.selected:active, 
+ul.main-menu li.main-menu-item .button a.selected:hover
+{
+	color:#fff;
+}
+ul.main-menu li.main-menu-item .button a.selected
+{
+	color:#fff;
+	background:rgba(222,50,46,.68);
+	padding:0 0 0 10px;
+	margin-right:12px;
+	margin-left:12px;
+}
+ul.main-menu li.main-menu-item .button a.selected::before,
+ul.main-menu li.main-menu-item .button a.selected::after {
+	content:'';
+	display:block;
+	position:absolute;
+	top:0;
+	height:48px;
+	background-repeat:no-repeat;
+	background-position: 0 0;
+}
+ul.main-menu li.main-menu-item:nth-child(3) .button a::before,
+ul.main-menu li.main-menu-item .button a.selected::before {
+	background-image:url(images/a_before.png);
+	width:25px;
+	left:-25px;
+}
+ul.main-menu li.main-menu-item:nth-child(3) .button a::after,
+ul.main-menu li.main-menu-item .button a.selected::after {
+	background-image:url(images/a_after.png);
+	width:26px;
+	right:-26px;
+}

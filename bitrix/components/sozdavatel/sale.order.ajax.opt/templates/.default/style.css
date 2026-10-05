@@ -1,0 +1,69 @@
+#order_data table.balance td {
+	padding: 2px 5px;
+	}
+#order_data {
+	width: 940px;
+	padding-right: 10px;
+}
+
+table#order_data td:last-child {
+	padding-right: 10px;
+	}
+
+#order_data td {
+	vertical-align: top;
+}
+
+#order_comment {
+	width: 99%;
+	text-align: left;
+}
+
+#order_data input {
+	width: 80px;
+}
+
+#recommend-container>td {
+	padding-top: 5px;
+	}
+#recommend {
+	width: 100%;
+	text-align: left;
+}
+
+#recommend th,
+#recommend td {
+	border: 1px solid #ccc;
+	vertical-align: middle;
+	padding: 2px;
+	}
+#recommend th {
+	text-align: center;
+}
+#recommend .wide70 {
+	width: 70%;
+}
+#recommend .checkbox_td{
+	text-align: center;
+	width: 10px;
+	white-space: nowrap;
+}
+#recommend .checkbox_td input {
+	width: auto;
+}
+
+#plan_bills {
+	padding: 10px;
+	width: 500px;
+}
+
+#assortiment_table {
+	width: 100%;
+	padding: 0px;
+	text-align: left;
+}
+
+#assortiment_table input {
+	width: 100%;
+	padding: 2px;
+}

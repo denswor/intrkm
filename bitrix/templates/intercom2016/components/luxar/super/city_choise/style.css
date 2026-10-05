@@ -1,0 +1,52 @@
+#city_choiser {
+	float:left;
+	margin-right:35px;
+}
+	#city_choiser .current_city a:link,
+	#city_choiser .current_city a:visited {
+		line-height:19px;
+		color:#52575b;
+		text-decoration:none;
+	}
+		#city_choiser .current_city a span {
+			display:inline-block;
+			vertical-align:top;
+			width:15px;
+			height:21px;
+			background:url(images/current.png) no-repeat 0 0;			
+		}
+	#city_choiser .current_city a:hover {
+		color:#de322e;
+		text-decoration:none;
+	}
+		#city_choiser .current_city a:hover span {
+			background-position:0 -21px;
+		}
+.cityChoiser-city-list ul {
+	width:25%;
+	float:left;
+	margin:0;
+	padding:0;
+}
+	.cityChoiser-city-list ul li {
+		margin:0 0 13px 0;
+		list-style-type:none;		
+	}
+		.cityChoiser-city-list ul li a:link,
+		.cityChoiser-city-list ul li a:visited {
+			font-size:13px;
+			color:#2f7cbb;
+			text-decoration:underline;
+		}
+		.cityChoiser-city-list ul li a:hover {
+			text-decoration:none;
+		}
+		.cityChoiser-city-list ul li .current_city {
+			color:#000;
+			font-weight:bold;
+		}
+@media screen and (max-width:768px) {
+	.cityChoiser-city-list ul {
+		width:50%;
+	}
+}

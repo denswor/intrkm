@@ -1,0 +1,16 @@
+div.item {width: 135px; display: inline-block; vertical-align: top; font-size: 12px; text-align: center; margin-right: 15px; cursor: pointer;}
+
+div.item div.name_block {margin-top:20px; padding: 5px; font-weight: bold; font-size: 11px; border: 1px dashed #b8bfc2; 
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    border-radius: 5px; 
+    min-height: 40px;
+}
+
+div.item div.name {text-transform: uppercase; height: 30px;}
+
+div.item div.price {background-color: #fdc202; font-weight: bold; margin: 10px 20px; padding: 3px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    border-radius: 10px;
+}

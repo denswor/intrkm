@@ -1,0 +1,4 @@
+<?php
+
+$MESS['LM_CATALOGS_FROM_START'] = 'с';
+$MESS['LM_CATALOGS_HORSEPOWER'] = 'л.с.';

@@ -1,0 +1,25 @@
+.registratsiya {
+  margin-bottom: 20px; }
+  .registratsiya__types {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px; }
+    @media screen and (max-width: 749px) {
+      .registratsiya__types {
+        flex-wrap: wrap; } }
+    .registratsiya__types_item {
+      width: calc(50% - 10px);
+      background: rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      box-sizing: border-box; }
+      @media screen and (max-width: 749px) {
+        .registratsiya__types_item {
+          width: 100%; } }
+      .registratsiya__types_item span {
+        display: block; }
+      .registratsiya__types_item_title {
+        font-weight: bold;
+        font-size: 1.2em;
+        margin-bottom: 10px; }
+
+/*# sourceMappingURL=style.css.map */

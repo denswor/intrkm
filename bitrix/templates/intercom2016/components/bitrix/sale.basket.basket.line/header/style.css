@@ -1,0 +1,37 @@
+.bx-basket {}
+.bx-basket-block {
+	
+}
+.bx-basket-block a:link,
+.bx-basket-block a:visited {
+	background:url(images/cart.png) no-repeat;
+	display:block;
+	position:relative;
+	line-height:27px;
+	padding-left:44px;
+	text-decoration:none;
+	font-size:18px;
+	color:#2c2c2c;
+	font-weight:600;
+	min-height:27px;
+}
+.bx-basket-block a:hover {
+	color:#de322e;
+}
+.bx-basket-block a span.num-poducts {
+	display:inline-block;
+	min-width:20px;
+	text-align:center;
+	line-height:20px;
+	border-radius:10px;
+	background:#de322e;
+	color:#fff;
+	font-size:12px;
+	position:absolute;
+	top:0px;
+	left:19px;
+}
+.bx-basket-block a .currency {
+	font-weight:normal;
+	color:#6b6b6b;
+}

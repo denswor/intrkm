@@ -1,0 +1,84 @@
+.sale-short-list {
+	
+}
+	.sale-short-list .sale-short-item {
+		float:left;
+		margin:0 10px 10px 0;
+		padding:0;
+		width:205px;
+		height:196px;
+		background:#fff;
+		box-shadow:0 1px 1px rgba(0,0,0,.23);
+		position:relative;
+		border-radius:20px;
+		transition:transform .3s linear;
+	}
+	.sale-short-list .sale-short-item:hover {
+		transform:translate(0,-10px);
+	}
+		.sale-short-list .sale-short-item a.image {
+			display:block;
+			width:205px;
+			height:196px;
+			border-radius:20px;
+			background-repeat:no-repeat;
+			background-position:center center;
+		}
+		.sale-short-list .sale-short-item a.readmore:link,
+		.sale-short-list .sale-short-item a.readmore:visited {
+			font-size:12px;
+			text-decoration:none;
+			color:#de322e;
+			position:absolute;
+			right:12px;
+			bottom:7px;
+		}
+		.sale-short-list .sale-short-item:hover a.readmore {
+			text-decoration:underline;
+		}
+
+@media screen and (max-width:500px) {
+	.sale-short-list .sale-short-item:nth-child(1),
+	.sale-short-list .sale-short-item:nth-child(2) {
+		display:inline-block;
+	}	
+	
+}
+@media screen and (min-width:500px) and (max-width:768px) {
+	.sale-short-list .sale-short-item:nth-child(1),
+	.sale-short-list .sale-short-item:nth-child(2),
+	.sale-short-list .sale-short-item:nth-child(3) {
+		display:inline-block;
+	}
+}
+@media screen and (min-width:670px) and (max-width:768px) {
+	.sale-short-list .sale-short-item:nth-child(1),
+	.sale-short-list .sale-short-item:nth-child(2),
+	.sale-short-list .sale-short-item:nth-child(3),
+	.sale-short-list .sale-short-item:nth-child(4) {
+		display:inline-block;
+	}
+}
+@media screen and (max-width:768px) {
+	.sale-short-list .sale-short-item {
+		display:none;
+		float:none;
+	}
+	.sale-short-list .sale-short-item:hover {
+		transform:none;
+	}
+	.sale-short-list .sale-short-item {
+		margin:0 5px;
+		width:140px;
+		height:140px;
+		padding:5px;
+	}
+	.sale-short-list .sale-short-item a.image {
+		width:auto;
+		background-size:contain;
+		height:140px;
+	}
+	.sale-short-list {
+		text-align:center;
+	}
+}

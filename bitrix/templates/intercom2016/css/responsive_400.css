@@ -1,0 +1,123 @@
+@media screen and  (max-width:768px) {
+	
+	/* основные стили */
+	html {
+		min-height:auto;
+	}
+	.page_container {
+		width:100%;
+		position:relative;
+		margin:0 auto;
+	}
+	.page_container.text {
+		width:96%;
+		padding:0 2%;
+	}
+	body {
+		min-width:300px;
+	}
+	
+	h2.block_title, 
+	.block_title {
+		color:#393939;		
+		font-size:22px;
+	}
+	.block_title:before,
+	.block_title:after {
+		display:none;
+	}
+	.content_container {
+		margin-left:3px;
+		margin-right:3px;
+	}
+	
+	/* шапка */
+	#header_top_menu,
+	#automarket,
+	#header_search,
+	#header_phone,
+	#top_menu_container,
+	.fast_order_fixed_container,
+	#scroll_top {
+		display:none;
+	}
+	
+	#header {
+		background:none;
+		height:55px;
+	}
+		#logo {
+			position:relative;
+			left:auto;
+			top:auto;
+			text-align:center;
+			line-height:55px;
+			overflow:hidden;
+		}
+			#logo img { vertical-align:middle; }
+		#header_cart {
+			position:relative;
+			left:auto;
+			top:auto;
+			float:right;
+			line-height:55px;
+			margin:16px 3px 0 0;
+		}
+			#header_cart strong { display:none; }
+		#header-burger {
+			display:block;
+			float:left;
+			padding:18px 0 10px 16px;
+		}
+			#header-burger a {
+				display:block;
+				width:23px;
+				height:18px;
+				background:url(/bitrix/templates/intercom2016/components/bitrix/menu/main/images/burger.png) no-repeat 0 0;
+			}
+				#header-burger a:hover {
+					background-position:0 -18px;
+				}
+	
+	/* футер */
+	#footer-container {
+		background:url(../images/top_menu_container_bcg.png);
+	}
+	#footer {
+		height:auto;
+		padding:3%;
+		width:auto;
+	}
+		#footer-menu {
+			display:none;
+		}
+		#footer_phone,
+		#footer-sub-menu,
+		#footer_logo,
+		#development,
+		#footer_copyright {
+			position:relative;
+			top:auto;
+			left:auto;
+			right:auto;
+			margin-bottom:20px;
+		}
+		#footer_logo {
+			text-align:center;
+			display:block;
+		}
+		#development {
+			text-align:center;
+		}
+		.footer-sub-menu-item {
+			margin:0 6% 20px 0;
+		}
+	
+	/* главная. блок слайдера */
+	.index_slider_fast_order_container .fast_order_container {
+		display:none;
+	}
+	
+	
+	
+}

@@ -1,0 +1,1 @@
+<a href="https://luxar.group/" target="_blank">Разработка сайта Luxar Group</a> | <a href="mailto:info@luxarpro.ru" target="_blank">Техподдержка</a>

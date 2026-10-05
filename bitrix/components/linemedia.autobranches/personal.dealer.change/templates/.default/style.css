@@ -1,0 +1,62 @@
+.lm-auto-search-parts,
+.lm-auto-search-catalogs { border-collapse: collapse; width: 100%;}
+
+.lm-auto-search-parts th,
+.lm-auto-search-parts td,
+.lm-auto-search-catalogs td,
+.lm-auto-search-catalogs th{ border: 1px solid silver;font: 0.85em Tahoma, Arial, Helvetica, sans-serif;}
+
+.lm-auto-search-parts td,
+.lm-auto-search-catalogs td { padding: 3px 5px;}
+
+.lm-auto-search-catalogs tr:hover { cursor: pointer; background: #DEDEDE;}
+.lm-auto-search-catalogs-go a{ font-size: 1em; font-weight: bold;}
+
+.lm-auto-search-parts th,
+.lm-auto-search-catalogs th {white-space:nowrap; font-weight: bold; background: #F2F2F2; padding: 6px 3px;}
+
+.lm-auto-search-parts .sku {white-space:nowrap}
+
+.lm-auto-search-parts-title {}
+.lm-auto-search-parts-article { width: 80px;}
+.lm-auto-search-parts-brand { width: 100px;}
+.lm-auto-search-parts-quantity { width: 40px;}
+.lm-auto-search-parts-weight {width: 40px;}
+.lm-auto-search-parts-supplier {width: 70px;}
+.lm-auto-search-parts-modified { width: 70px;}
+.lm-auto-search-parts-price { width: 60px;}
+.lm-auto-search-parts-basket { width: 30px;}
+
+.lm-auto-search-catalogs-brand { width: 200px;}
+.lm-auto-search-catalogs-go { width: 200px;}
+
+#lm-auto-search-ajax-loader-img{width:64px;height:64px; margin:auto; background-image:url(images/preload.gif)}
+
+.lm-auto-main-search-form .lm-auto-partial-search-block { margin-top: 5px; }
+.lm-auto-main-search-form .lm-auto-partial-search-block input { margin: 0px; display: inline; }
+.lm-auto-main-search-form .lm-auto-partial-search-block label.lm-auto-partial-search { color: #777; display: inline; cursor: pointer; }
+
+.lm-auto-branches-branch-data {
+    
+}
+
+.lm-auto-branches-branch-data td {
+    border: none;
+    padding: 3px;
+}
+
+.lm-auto-branches-branch-data td.field {
+    text-align: right;
+    vertical-align: top;
+}
+
+.lm-auto-branches-branch-data td.value {
+    font-weight: bold;
+    text-align: left;
+}
+
+.lm-auto-branches-branch-data td.common {
+    padding: 5px;
+    text-align: left;
+}
+

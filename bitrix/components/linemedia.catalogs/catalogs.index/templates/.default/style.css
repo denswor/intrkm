@@ -1,0 +1,36 @@
+/*.lm-hl-catalogs-list-item { display: inline-block; width: 25%; cursor: pointer;}
+
+.lm-hl-catalogs-list-item {margin-bottom: 20px;}*/
+
+.lm-hl-catalogs-list-item {
+    background: none repeat scroll 0 0 #FFFFFF;
+    box-shadow: 5px 5px 5px -1px #E0E0E0;
+    display: inline-block;
+    margin: 10px 9px;
+    padding: 10px;
+    position: relative;
+    vertical-align: top;
+    width: 25%;
+	min-height:210px;
+}
+.lm-hl-catalogs-list-item:hover {
+    border-color: #0088CC;
+    box-shadow: 0 1px 4px rgba(0, 105, 214, 0.25);
+    overflow: visible;
+    z-index: 2;
+}
+.lm-hl-catalogs-list-item .item_img-block{
+	height: 130px;
+    margin-bottom: 10px;
+    position: relative;
+    text-align: center;
+    width: 130px;
+	margin:0 auto;
+}
+
+.lm-hl-catalogs-list-item .quantity {
+    font-size: 15px;
+    font-weight: normal;
+    color: #636363;
+    margin: 5px 0 0 0;
+}

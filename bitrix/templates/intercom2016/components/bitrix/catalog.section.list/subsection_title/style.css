@@ -1,0 +1,15 @@
+.subsection_title {
+	margin-bottom:10px;
+}
+	.subsection_title h2 {
+		text-align:center;
+		color:#de322e;
+		font-size:24px;
+		font-style:italic;
+		text-transform:uppercase;
+		margin:0;
+		padding:0;
+	}
+	.subsection_title h3 {
+		margin-bottom:10px;
+	}

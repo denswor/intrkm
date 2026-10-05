@@ -1,0 +1,74 @@
+.shop_item_block {
+	background:#fff;
+	box-shadow:0 1px 2px rgba(0,0,0,.23);
+	border-radius:20px;
+	padding:10px 20px;
+	margin-bottom:20px;
+}
+	.shop_item_block h1 {
+		border-bottom:1px solid #d3d3d3;
+		text-transform:uppercase;
+		margin:0 0 20px 0;
+		padding:0 10px 8px 10px;
+		color:#000000;
+		font-size:22px;
+		font-weight:600;
+	}
+	.shop_item_block .shop_photo {
+		float:left;
+		margin: 0 20px 0 0;
+	}
+		.shop_item_block .shop_photo img {
+			max-width:420px;
+			border-radius:4px;
+		}
+	.shop_item_block .shop_info {
+		overflow:hidden;
+		margin-bottom:20px;
+	}
+		.shop_item_block .address_container {
+			width:49%;
+			float:left;
+			margin-right:1%;
+		}
+		.shop_item_block .services_container {
+			width:49%;
+			float:right;
+			margin-left:1%;
+		}
+		.shop_item_block .shop_info ul {
+			margin:0;
+			padding:0;
+		}
+			.shop_item_block .shop_info ul li {
+				margin:0 0 5px 0;
+				padding:0;
+				list-style-type:none;
+				color:#7c7c7c;
+				font-size:14px;
+				line-height:1.3em;
+			}
+				.shop_item_block .shop_info ul li span { color:#000; }
+			.shop_item_block .services_container ul li {
+				padding-left:30px;
+				background-repeat:no-repeat;
+				min-height:25px;
+				background-position:left 0;
+				line-height:25px;
+				color:#000;
+			}
+				.shop_item_block .services_container ul li a:link,
+				.shop_item_block .services_container ul li a:visited {
+					color:#000;
+				}
+	.shop_item_block h2 {
+		color:#000;
+		font-size:24px;
+		font-weight:normal;
+		text-transform:uppercase;
+		margin:0 0 10px 0;
+		padding:0;
+	}
+	.shop_item_block .map {
+		height:400px;
+	}

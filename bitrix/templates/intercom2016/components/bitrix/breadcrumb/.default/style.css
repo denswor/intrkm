@@ -1,0 +1,36 @@
+.bx-breadcrumb {
+	color: #2d2d2d;
+	font-weight:600;
+	background:url(images/line.png) repeat-x bottom;
+	padding-bottom:10px;
+	margin-bottom:10px;
+}
+.bx-breadcrumb i {
+	font-size: 14px;
+	vertical-align: middle;
+	margin-right: 5px;
+}
+.bx-breadcrumb .bx-breadcrumb-item {
+	float: left;
+	white-space: nowrap;
+	vertical-align: middle;
+	margin-right: 10px;
+}
+.bx-breadcrumb .bx-breadcrumb-item span {
+	font-size: 14px;
+}
+.bx-breadcrumb .bx-breadcrumb-item a:link,
+.bx-breadcrumb .bx-breadcrumb-item a:visited {
+	text-decoration:none;
+	color:#2d2d2d;
+}
+.bx-breadcrumb .bx-breadcrumb-item a:hover {
+	text-decoration:underline;
+}
+@media screen and  (max-width:768px) {
+	
+	.bx-breadcrumb {
+		padding-left:20px;
+		padding-right:20px;
+	}
+}

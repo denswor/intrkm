@@ -1,0 +1,21 @@
+.bx-vote-bar .bx-vote-block-input-wrap {
+  display: flex;
+}
+.bx-vote-bar .bx-vote-block-input-wrap label {
+  float: none;
+  width: auto;
+}
+.bx-vote-bar .bx-vote-block-input-wrap label img {
+  max-width: 200px;
+}
+@media screen and (max-width: 500px) {
+  .bx-vote-bar .bx-vote-block-input-wrap label img {
+    max-width: 100px;
+  }
+}
+
+.bx-vote-question-image img {
+  max-width: 100%;
+}
+
+/*# sourceMappingURL=style.css.map */

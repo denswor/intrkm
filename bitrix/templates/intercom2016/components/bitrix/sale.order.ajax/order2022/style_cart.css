@@ -1,0 +1,29 @@
+.bx_ordercart .bx_ordercart_photo_container {
+	padding-left:0;
+}
+.bx_ordercart_order_pay_left {
+	width:48%;
+	margin-right:2%;
+	float:left;
+}
+.bx_ordercart_order_pay_right {
+	width:48%;
+	margin-left:2%;
+	float:right;
+}
+@media screen and (max-width:768px) {
+	.bx_ordercart_order_pay_right,
+	.bx_ordercart_order_pay_left {
+		float:none;
+		width:96%;
+		margin:0 auto 20px auto;
+	}
+	#order_form_div input[type="text"],
+	#order_form_div input[type="password"],
+	#order_form_div textarea,
+	#order_form_div select {
+		width:90% !important;
+		max-width:90% !important;
+	}
+}
+

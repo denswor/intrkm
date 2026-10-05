@@ -1,0 +1,19 @@
+.manufacturer_picture_list ul {
+	margin:0;
+	padding:0;
+}
+	.manufacturer_picture_list ul li {
+		margin:0;
+		padding:0;
+		list-style-type: none;
+		float:left;
+		width:16.6%;
+	}
+		.manufacturer_picture_list ul li a {
+			display:block;
+			height:60px;
+			margin:5px;
+			background-repeat:no-repeat;
+			background-position:center center;
+			background-size:contain;
+		}

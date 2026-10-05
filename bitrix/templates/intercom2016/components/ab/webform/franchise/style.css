@@ -1,0 +1,23 @@
+.webform_container {
+	
+}
+	.webform_container input[type="text"],
+	.webform_container select,
+	.webform_container textarea {
+		border:1px solid #c9c9c9;
+		background:#fff;
+		padding:0 10px;
+		color:#1c313a;
+		width:95%;
+		border-radius:6px;
+		font-size:12px;
+		height:36px;
+		line-height:36px;
+	}
+	.form_list_2 dt {
+		font-weight:600;
+		margin-bottom:2px;
+	}
+	.form_list_2 dd {
+		margin:0 0 10px 0;
+	}
