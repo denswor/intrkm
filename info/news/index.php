@@ -1,4 +1,13 @@
-<?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
+<?php
+if ((getenv('DDEV_SITENAME') === 'interkom' || getenv('DDEV_PROJECT') === 'interkom')
+    && strtolower(explode(':', $_SERVER['HTTP_HOST'] ?? '')[0]) === 'new.interkom.ddev.site') {
+    define('IK_STOREFRONT', true);
+    define('IK_CONTENT', true);
+    define('IK_CONTENT_PAGE', 'news');
+    require $_SERVER['DOCUMENT_ROOT'].'/local/templates/interkom/start.php';
+    return;
+}
+require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
 $APPLICATION->SetPageProperty("description", "На странице можно ознакомиться со всеми последними новостями компании АВТОмаркет Интерком");
 $APPLICATION->SetPageProperty("title", "Новости компании АВТОмаркет Интерком");
 $APPLICATION->SetTitle("");?> <?$APPLICATION->IncludeComponent(

@@ -1,0 +1,386 @@
+.store .item-picture {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 72px;
+  height: 80px;
+  background: white;
+  img,
+  .no-photo {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: contain;
+  }
+}
+.store .cart-demo section > div a {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  .item-picture img {
+    height: 80px;
+  }
+}
+.store .cart-demo > div .primary {
+  white-space: normal;
+  text-align: center;
+  padding: 0 8px;
+}
+.store .checkout {
+  .co-back {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 20px;
+    margin-bottom: 32px;
+    &:hover {
+      color: var(--red);
+    }
+  }
+  .co-steps {
+    display: flex;
+    gap: clamp(24px, 6vw, 88px);
+    margin: 32px 0;
+    button {
+      color: var(--muted);
+      font-size: 15px;
+      font-weight: 500;
+      span {
+        width: 24px;
+        line-height: 24px;
+        border-radius: 50%;
+        background: var(--soft);
+        font-size: 13px;
+      }
+    }
+    [aria-current],
+    button:hover {
+      color: var(--ink);
+      span {
+        background: var(--red);
+        color: white;
+      }
+    }
+  }
+  .co-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) calc((100% - 60px) / 3);
+    gap: 30px;
+    align-items: start;
+  }
+  .co-fields {
+    section {
+      display: grid;
+      gap: 24px;
+      scroll-margin-top: 88px;
+    }
+    section + section {
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+    details {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 16px;
+    }
+    summary {
+      font-weight: 400;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 20px;
+    }
+    textarea {
+      margin-top: 16px;
+      resize: vertical;
+      font: inherit;
+    }
+  }
+  .co-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    align-items: start;
+  }
+  .co-field {
+    display: grid;
+    gap: 8px;
+    min-width: 0;
+    font:
+      500 15px/20px "Golos Text Variable",
+      sans-serif;
+    input {
+      height: 58px;
+      font-weight: 400;
+    }
+    small {
+      color: var(--red);
+      font-size: 13px;
+    }
+  }
+  .co-field input,
+  textarea {
+    width: 100%;
+    padding: 16px;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    &::placeholder {
+      color: var(--muted);
+    }
+    &[aria-invalid="true"] {
+      border-color: var(--red);
+    }
+  }
+  .co-choice {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    min-height: 78px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 20px;
+    cursor: pointer;
+    &:has(:checked) {
+      border-color: var(--red);
+    }
+    small {
+      font-weight: 400;
+      margin-top: 4px;
+    }
+    input {
+      appearance: none;
+      flex: none;
+      margin: 0;
+      width: 20px;
+      height: 20px;
+      border: 1px solid var(--muted);
+      border-radius: 50%;
+      cursor: pointer;
+      &:checked {
+        border: 5px solid var(--red);
+      }
+    }
+  }
+  .co-location {
+    display: grid;
+    justify-items: start;
+    gap: 8px;
+    padding: 16px;
+    background: var(--soft);
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 20px;
+    strong {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 500;
+    }
+    button {
+      color: var(--link);
+    }
+    label {
+      width: 100%;
+    }
+    input {
+      height: 52px;
+    }
+  }
+  .co-success {
+    color: #116741;
+  }
+  .co-error {
+    color: var(--red);
+  }
+  .co-order {
+    display: grid;
+    gap: 16px;
+    background: var(--soft);
+    border-radius: 8px;
+    padding: 24px;
+    overflow-wrap: anywhere;
+    min-width: 0;
+    h2,
+    .co-total {
+      font-size: 20px;
+      line-height: 26px;
+      font-weight: 600;
+    }
+    a {
+      color: var(--link);
+      font-size: 14px;
+    }
+    strong {
+      font-weight: 500;
+      font-size: 15px;
+      line-height: 20px;
+    }
+    .co-product {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: 72px minmax(0, 1fr);
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+      > div:last-child {
+        display: grid;
+        align-content: center;
+        gap: 8px;
+      }
+      small {
+        font-size: 13px;
+      }
+    }
+    .co-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      strong {
+        white-space: nowrap;
+      }
+    }
+    .co-total {
+      border-top: 1px solid var(--line);
+      padding-top: 16px;
+      strong {
+        font-size: 22px;
+        line-height: 28px;
+        font-weight: 700;
+      }
+    }
+    .co-consent {
+      display: flex;
+      align-items: start;
+      gap: 8px;
+      font-size: 13px;
+      line-height: 18px;
+      color: var(--link);
+      cursor: pointer;
+      input {
+        width: 20px;
+        height: 20px;
+        flex: none;
+        margin: 0;
+        accent-color: var(--red);
+      }
+      input[aria-invalid="true"] {
+        outline: 1px solid var(--red);
+      }
+    }
+    .co-dark {
+      background: var(--dark);
+    }
+    [data-result] {
+      font-size: 13px;
+      line-height: 18px;
+    }
+  }
+  @media (max-width: 1150px) {
+    .co-layout {
+      grid-template-columns: minmax(0, 1fr) 336px;
+    }
+    .co-order {
+      padding: 16px;
+    }
+  }
+  @media (max-width: 959px) {
+    .co-layout {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 24px;
+    }
+  }
+  @media (max-width: 680px) {
+    .co-pair {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .co-steps {
+      gap: 4px;
+      justify-content: space-between;
+      margin: 24px 0;
+      button {
+        font-size: 13px;
+        gap: 6px;
+      }
+    }
+    .co-back {
+      margin-bottom: 24px;
+    }
+    .co-field input {
+      font-size: 16px;
+    }
+    .co-order .co-product {
+      gap: 16px;
+    }
+  }
+  @media (max-width: 374px) {
+    .co-steps button {
+      gap: 4px;
+      font-size: 12px;
+    }
+    .co-order .co-product {
+      gap: 8px;
+    }
+    .co-order .primary {
+      padding: 0 8px;
+    }
+  }
+}
+
+.store .checkout .co-receipt {
+  display: grid;
+  gap: 24px;
+  margin-top: 32px;
+  max-width: 630px;
+  padding: 24px;
+  border-radius: 8px;
+  background: var(--soft);
+  font-size: 16px;
+  line-height: 24px;
+  strong {
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+  }
+  p:last-of-type {
+    color: var(--muted);
+  }
+  small {
+    display: block;
+    margin-top: 8px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .primary {
+    width: min(196px, 100%);
+    justify-content: center;
+    height: 48px;
+  }
+  @media (max-width: 680px) {
+    margin-top: 24px;
+  }
+}
+
+// The checkout follows the cart's columns, spacing and summary treatment.
+.store .checkout {
+  min-width:0;
+  h1 {margin:0 0 32px}
+  h2 {font-size:22px;line-height:28px;margin:0}
+  .co-back {margin-bottom:24px}
+  .co-steps {max-width:850px;gap:32px;margin:0 0 32px;padding:0 0 24px;border-bottom:1px solid var(--line);button {gap:8px} button span {display:grid;place-items:center;flex:none;width:32px;height:32px;font-size:14px}}
+  .co-layout {grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:30px}
+  .co-fields {min-width:0;section {gap:24px;scroll-margin-top:152px} section+section {margin-top:32px;padding-top:32px} section>small {color:var(--muted);font-size:14px;line-height:24px}}
+  .co-field {font-family:inherit;font-weight:500;font-size:15px;line-height:24px;input {height:48px;padding:0 16px;font-size:16px;line-height:24px} input::placeholder {color:var(--muted)}}
+  .co-pair {align-items:stretch}
+  .co-choice {min-height:88px;font-size:16px;line-height:24px;small {display:block;font-size:13px;line-height:20px;color:var(--muted)} input:disabled {cursor:default} &:has(:disabled) {opacity:.55;cursor:default}}
+  .co-location {padding:24px;font-size:16px;line-height:24px; &[data-pickup] {display:flex;align-items:flex-start;gap:16px} >svg {width:24px;height:24px;flex:none} .co-location-copy {display:grid;gap:8px;min-width:0} strong {font-size:16px;line-height:24px} button {justify-self:start;min-height:32px;padding:0} small {font-size:14px;line-height:24px;color:var(--muted)} small.co-success {color:#116741}}
+  .co-fields details {padding:0; summary {display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none;padding:16px;color:var(--ink);font-size:16px;line-height:24px;cursor:pointer; &::-webkit-details-marker {display:none} svg {width:20px;height:20px;flex:none}} &[open] summary svg {transform:rotate(180deg)} textarea {display:block;width:calc(100% - 32px);margin:0 16px 16px}}
+  .co-sidebar {min-width:0;display:grid;gap:16px;position:sticky;top:152px}
+  .co-order {padding:24px;gap:24px; h2 {font-size:22px;line-height:28px} .co-product {grid-template-columns:64px minmax(0,1fr);gap:16px;padding-bottom:24px; .item-picture {width:64px;height:80px;background:transparent} strong {font-size:14px;line-height:24px;font-weight:500} small {font-size:13px;line-height:20px;color:var(--muted)} .co-line {flex-wrap:wrap;row-gap:4px;strong {margin-left:auto}}} >.co-line:not(.co-total):not(:first-child) {align-items:baseline;small {font-size:14px;line-height:24px;color:var(--muted)} strong {font-size:14px;line-height:24px}} .co-total {padding-top:16px;font-size:20px;line-height:28px;strong {font-size:24px;line-height:32px}} .primary {width:100%;min-height:48px} .co-consent {font-size:13px;line-height:20px;color:var(--ink);gap:12px} >[data-result] {color:var(--muted);font-size:13px;line-height:20px} >[data-result].co-error {color:var(--red)}}
+  .co-help {padding:24px;border:1px solid var(--line);border-radius:8px; h2 {font-size:18px;line-height:24px;margin:0 0 16px} a {display:flex;gap:12px;align-items:center;color:var(--ink);font-size:14px;line-height:24px;overflow-wrap:anywhere} a+a {margin-top:16px} svg {width:20px;height:20px;flex:none}}
+  @media(max-width:1100px) {.co-layout {grid-template-columns:minmax(0,1fr) 300px}.co-order {padding:24px}}
+  @media(max-width:880px) {.co-layout {grid-template-columns:1fr;gap:32px}.co-sidebar {position:static}.co-steps {max-width:none}.co-fields section {scroll-margin-top:88px}}
+  @media(max-width:680px) {h1 {margin-bottom:24px} h2 {font-size:20px;line-height:28px}.co-steps {gap:8px;justify-content:space-between;padding-bottom:16px;margin-bottom:24px;button {gap:8px;font-size:13px} button span {width:24px;height:24px;font-size:12px}}.co-location,.co-order,.co-help {padding:16px}.co-order h2 {font-size:20px;line-height:28px}.co-order .co-product {grid-template-columns:64px minmax(0,1fr)}.co-fields section+section {margin-top:32px;padding-top:32px}.co-choice {min-height:88px}}
+  @media(max-width:374px) {.co-steps {gap:8px;button {font-size:12px;gap:4px}}}
+}

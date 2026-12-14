@@ -1,4 +1,11 @@
-<?
+<?php
+if ((getenv('DDEV_SITENAME') === 'interkom' || getenv('DDEV_PROJECT') === 'interkom')
+    && strtolower(explode(':', $_SERVER['HTTP_HOST'] ?? '')[0]) === 'new.interkom.ddev.site') {
+    define('IK_STOREFRONT', true);
+    require $_SERVER['DOCUMENT_ROOT'].'/local/templates/interkom/start.php';
+    return;
+}
+
 define('INDEX_PAGE', true);
 require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
 $APPLICATION->SetPageProperty("description", "Интернет-магазин автозапчастей Интерком занимается оптовой и розничной продажей автозапчастей и аксессуаров для легковых отечественных и импортных автомобилей.");

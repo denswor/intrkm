@@ -1,4 +1,13 @@
-<?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
+<?php
+if ((getenv('DDEV_SITENAME') === 'interkom' || getenv('DDEV_PROJECT') === 'interkom')
+    && strtolower(explode(':', $_SERVER['HTTP_HOST'] ?? '')[0]) === 'new.interkom.ddev.site') {
+    define('IK_STOREFRONT', true);
+    define('IK_CONTENT', true);
+    define('IK_CONTENT_PAGE', 'shops');
+    require $_SERVER['DOCUMENT_ROOT'].'/local/templates/interkom/start.php';
+    return;
+}
+require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
 $APPLICATION->SetPageProperty("description", "Магазины компании «АВТОмаркет Интерком» можно встретить во многих городах Урала. Ниже представлена информация о розничных точках продаж «АВТОмаркет Интерком»");
 $APPLICATION->SetPageProperty("title", "Магазины компании «АВТОмаркет Интерком» на Урале");
 $APPLICATION->SetTitle("Магазины");?><?$APPLICATION->IncludeComponent(

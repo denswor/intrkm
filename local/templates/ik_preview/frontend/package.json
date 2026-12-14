@@ -1,0 +1,19 @@
+{
+  "name": "interkom-ui",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "@fontsource-variable/golos-text": "5",
+    "feather-icons": "4.29.2",
+    "overlayscrollbars": "^2.17.1"
+  },
+  "devDependencies": {
+    "sass": "1",
+    "typescript": "5",
+    "vite": "7",
+    "vite-plugin-singlefile": "2"
+  }
+}

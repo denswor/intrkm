@@ -1,4 +1,18 @@
-<?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
+<?php
+if ((getenv('DDEV_SITENAME') === 'interkom' || getenv('DDEV_PROJECT') === 'interkom')
+    && strtolower(explode(':', $_SERVER['HTTP_HOST'] ?? '')[0]) === 'new.interkom.ddev.site') {
+    $contentRoutes=['/catalog/rasprodazha/'=>'sale','/catalog/utsenennye-tovary/'=>'clearance'];
+    $route=rtrim(parse_url($_SERVER['REQUEST_URI'],PHP_URL_PATH),'/').'/';
+    if(isset($contentRoutes[$route])) {
+        define('IK_CONTENT',true);
+        define('IK_CONTENT_PAGE',$contentRoutes[$route]);
+    } else define('IK_CATALOG', true);
+    define('IK_STOREFRONT', true);
+    require $_SERVER['DOCUMENT_ROOT'].'/local/templates/interkom/start.php';
+    return;
+}
+
+require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
 $APPLICATION->SetPageProperty("title", "Каталог автотоваров интернет-магазина Интерком Л");
 $APPLICATION->SetTitle("Каталог товаров");
 $APPLICATION->SetPageProperty("description", "Интернет магазин автозапчастей Интерком-Л - Мы предлагаем широкий ассортимент автозапчастей по низким ценам");
