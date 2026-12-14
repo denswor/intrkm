@@ -1,0 +1,12 @@
+Options -Indexes
+DirectoryIndex index.php
+ErrorDocument 404 default
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /design-demo/
+    # All assets and routes require the same Bitrix access check.
+    RewriteRule ^(?!index\.php$).* index.php [END]
+</IfModule>
+<IfModule !mod_rewrite.c>
+    Require all denied
+</IfModule>

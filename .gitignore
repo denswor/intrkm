@@ -33,6 +33,9 @@
 /.env
 /.env.*
 
+# Generated private demonstration package (source: tools/design-demo)
+/design-demo/
+
 # Database exports and diagnostic logs
 /*.sql*
 /1c_debug.txt
