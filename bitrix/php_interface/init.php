@@ -396,7 +396,6 @@ class LuxarUserEx
 
     public static function OnBeforeUserAddHandler( &$arFields )
     {
-        \Bitrix\Main\Diag\Debug::writeToFile( $arFields, 'OnBeforeUserAddHandler', 'log.txt');
 
         return self::OnBeforeUserUpdateHandler( $arFields );
 
@@ -404,7 +403,6 @@ class LuxarUserEx
 
     public static function OnBeforeUserRegisterHandler( &$arFields )
     {
-        //\Bitrix\Main\Diag\Debug::writeToFile( $arFields, 'OnBeforeUserRegisterHandler', 'log.txt');
         return self::OnBeforeUserUpdateHandler( $arFields );
 
     }
@@ -412,14 +410,12 @@ class LuxarUserEx
     public static function OnBeforeUserUpdateHandler( &$arFields )
     {
 
-        //\Bitrix\Main\Diag\Debug::writeToFile( $arFields, 'OnBeforeUserUpdateHandler', 'log.txt');
 
         if((SITE_ID == 'lm' || SITE_ID == 's2') && !\Bitrix\Main\Context::getCurrent()->getRequest()->isAdminSection() )
         {
 
             $arFields['LOGIN'] = $arFields['EMAIL'];
 
-            \Bitrix\Main\Diag\Debug::writeToFile( $arFields, 'OnBeforeUserUpdateHandler notAdminSection', 'log.txt');
 
             return $arFields;
 

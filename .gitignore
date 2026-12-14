@@ -20,3 +20,14 @@
 .idea/
 .vscode/
 *.log
+
+/log.txt
+/log.txt.*
+
+# Legacy storefront is kept locally, outside the new implementation
+/local/templates/interkom2026/
+
+# Local backups and credentials must never be committed
+/.local-backups/
+/.env
+/.env.*
