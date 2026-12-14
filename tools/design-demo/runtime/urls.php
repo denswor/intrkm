@@ -3,7 +3,7 @@ if (!defined('IK_DEMO_ENTRY')) { http_response_code(404); exit; }
 function ikDemoUrl(string $url, string $current = '/'): string {
     if (str_starts_with($url, '/design-demo/index.php')) return $url;
     $assetPrefix='/design-demo/local/templates/ik_preview/dist/';
-    if(str_starts_with($url,$assetPrefix))return '/design-demo/index.php?asset='.rawurlencode(substr($url,strlen($assetPrefix)));
+    if(str_starts_with($url,$assetPrefix))return '/design-demo/index.php?asset='.rawurlencode(substr(parse_url($url, PHP_URL_PATH),strlen($assetPrefix)));
     if (str_starts_with($url, '?')) $url = '/design-demo'.$current.$url;
     if (!str_starts_with($url, '/design-demo/')) return $url;
     $parts = parse_url($url);

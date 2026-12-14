@@ -30,6 +30,8 @@ with zipfile.ZipFile(archive) as bundle:
             decoded=base64.b64decode(match[1]).decode()
             assert '/preview/auth.php' not in decoded and '/preview/sale.php' not in decoded,name
             assert '/design-demo/local/templates/ik_preview/dist/' not in decoded,name
+            assert 'fetch("/design-demo/api/' not in decoded,name
+            assert 'location.assign("/design-demo/search/' not in decoded,name
         if name.endswith('.js'):
             text=data.decode()
             assert '/preview/auth.php' not in text and '/preview/sale.php' not in text, name
@@ -40,6 +42,7 @@ with zipfile.ZipFile(archive) as bundle:
             if name not in ['index.php','access.php','config.php','urls.php']:
                 assert 'IK_DEMO_AUTHORIZED' in text,name
     shell=bundle.read('design-demo/local/templates/ik_preview/shell.php').decode()
+    assert "filemtime(__DIR__.'/dist/" not in shell
     assert "'customer'=>0" in shell and "'sessid'=>''" in shell
     state=bundle.read('design-demo/local/templates/ik_preview/state.php').decode()
     assert '$USER' not in state and '$_SESSION' not in state

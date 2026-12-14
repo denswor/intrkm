@@ -75,6 +75,8 @@ def main():
             text = (ROOT / 'local/templates/ik_preview' / name).read_text()
             if name == 'shell.php':
                 text = replace_once(text, "'/local/templates/ik_preview/dist/'", "'/design-demo/local/templates/ik_preview/dist/'")
+                text = text.replace("filemtime(__DIR__.'/dist/main.css')", "filemtime(dirname(__DIR__, 3).'/assets/main.css.php')")
+                text = text.replace("filemtime(__DIR__.'/dist/shop.js')", "filemtime(dirname(__DIR__, 3).'/assets/shop.js.php')")
                 text = re.sub(r'<div class="preview-note">.*?</div>',
                     '<div class="preview-note">Закрытая демонстрация дизайна · Корзина только в этом браузере · Заказы, оплата и изменение пользователей отключены</div>', text, count=1)
                 text = replace_once(text, "'sessid'=>bitrix_sessid()", "'sessid'=>'','demo'=>true")
@@ -103,10 +105,11 @@ def main():
                 text = text.replace('tree ? "/" :', 'tree ? "/design-demo/" :')
                 text = text.replace('==="#home"?"/":', '==="#home"?"/design-demo/":')
                 text = text.replace('a.href="/"', 'a.href="/design-demo/"')
+                text = text.replace('location.assign("/design-demo/search/?q="', 'location.assign("/design-demo/index.php?route=%2Fsearch%2F&q="')
                 # PDF links belong to the old site and are outside this review surface.
                 text = text.replace('/upload/pravila.pdf', '/design-demo/unavailable/')
             if path.name == 'predictive.ts':
-                text = replace_once(text, '/local/templates/interkom/suggest.php', '/design-demo/api/suggest.php')
+                text = replace_once(text, '/local/templates/interkom/suggest.php?q=', '/design-demo/index.php?route=%2Fapi%2Fsuggest.php&q=')
             if path.name == 'store.ts':
                 begin = text.index('  async function send(')
                 end = text.index('  const total =', begin)
