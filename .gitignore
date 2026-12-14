@@ -23,6 +23,7 @@
 
 /log.txt
 /log.txt.*
+/bitrix/php_interface/log.txt
 
 # Legacy storefront is kept locally, outside the new implementation
 /local/templates/interkom2026/
