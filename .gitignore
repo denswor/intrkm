@@ -32,3 +32,9 @@
 /.local-backups/
 /.env
 /.env.*
+
+# Database exports and diagnostic logs
+/*.sql*
+/1c_debug.txt
+/luxar_discounts_log.txt
+/pathLog.txt
